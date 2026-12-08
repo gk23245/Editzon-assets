@@ -1,0 +1,1113 @@
+{
+  "template": 11,
+  "compositions": [
+    {
+      "v": "Composition",
+      "objType": "Composition",
+      "introBlendMode": {
+        "o": 0,
+        "v": "Alpha",
+        "tag": "2_introOutro",
+        "t": "sel Alpha AddAlpha"
+      },
+      "_name": "Composition",
+      "introFadeDuration": {
+        "o": 1,
+        "v": 0,
+        "tag": "2_introOutro",
+        "t": "f 0.0 10.0"
+      },
+      "ver": "10",
+      "introFadeColor": {
+        "o": 3,
+        "v": -553648128,
+        "tag": "2_introOutro",
+        "t": "crgba"
+      },
+      "elements": [
+        {
+          "beatRangeValueLower": {
+            "o": 17,
+            "v": 50,
+            "tag": "beat",
+            "t": "f 0.0 50.0"
+          },
+          "beatRangeBarLast": {
+            "o": 16,
+            "v": 0.925000011920929,
+            "tag": "beat",
+            "t": "f 0.0 1.0"
+          },
+          "smooth": {
+            "o": 10,
+            "v": 1.5,
+            "tag": "1_spectrum",
+            "t": "f 0.1 1.0"
+          },
+          "starAndEndGap": {
+            "o": 9,
+            "v": 0,
+            "tag": "1_spectrum",
+            "t": "i 0 30"
+          },
+          "_name": "Audio Provider",
+          "mirrorSamples": {
+            "o": 7,
+            "v": 1,
+            "tag": "1_spectrum",
+            "t": "b"
+          },
+          "ver": "10",
+          "freqShift": {
+            "o": 6,
+            "v": 0,
+            "tag": "1_spectrumHz",
+            "t": "f 0.0 1.0"
+          },
+          "hzLinearFactor": {
+            "o": 5,
+            "v": 1,
+            "tag": "1_spectrumHz",
+            "t": "f 0.0 1.0"
+          },
+          "aWeight": {
+            "o": 19,
+            "v": 0.800000011920929,
+            "tag": "1_spectrum",
+            "t": "f 0.0 1.0"
+          },
+          "beatRangeValueHigher": {
+            "o": 18,
+            "v": 100,
+            "tag": "beat",
+            "t": "f 0.0 100.0"
+          },
+          "fftSize": {
+            "o": 1,
+            "v": 13,
+            "tag": "Performance",
+            "t": "i 7 13"
+          },
+          "sampleOutCount": {
+            "o": 2,
+            "v": 100,
+            "tag": "1_spectrum",
+            "t": "i 0 512"
+          },
+          "v": "AudioProvider",
+          "beatRangeBarFirst": {
+            "o": 15,
+            "v": 0,
+            "tag": "beat",
+            "t": "f 0.0 1.0"
+          },
+          "filterStrength": {
+            "o": 13,
+            "v": 0.10000000149011612,
+            "tag": "1_spectrum",
+            "t": "f 0.1 2.0"
+          },
+          "objType": "AudioProvider",
+          "sampleProvider": {
+            "o": 0,
+            "v": "Spectrum",
+            "tag": "0_general",
+            "t": "_child Waveform Spectrum"
+          },
+          "lowerHz": {
+            "o": 3,
+            "v": 75,
+            "tag": "1_spectrumHz",
+            "t": "f 0.0 300.0"
+          },
+          "higherHz": {
+            "o": 4,
+            "v": 300,
+            "tag": "1_spectrumHz",
+            "t": "f 300.0 18000.0"
+          },
+          "preSmooth": {
+            "o": 11,
+            "v": 1.5,
+            "tag": "1_spectrum",
+            "t": "f 0.1 1.0"
+          },
+          "filterRadius": {
+            "o": 12,
+            "v": 0,
+            "tag": "1_spectrum",
+            "t": "i 0 20"
+          },
+          "repeatSamples": {
+            "o": 8,
+            "v": 1,
+            "tag": "1_spectrum",
+            "t": "i 1 6"
+          },
+          "beatSmooth": {
+            "o": 14,
+            "v": 0.6629999876022339,
+            "tag": "beat",
+            "t": "f 0.1 1.0"
+          }
+        },
+        {
+          "TargetImage": {
+            "o": 15,
+            "v": "composition:2",
+            "tag": "1_appearance",
+            "t": "img composition:0"
+          },
+          "position": {
+            "o": 3,
+            "v": "0.500000 0.500000",
+            "tag": "0_general",
+            "t": "f2 -1.0 1.0"
+          },
+          "scale": {
+            "o": 9,
+            "v": "1.000000 1.000000",
+            "tag": "0_general",
+            "t": "f2 0.0 2.0"
+          },
+          "visible": {
+            "o": 1,
+            "v": 1,
+            "tag": "0_general",
+            "t": "b"
+          },
+          "alignmentPosition": {
+            "o": 7,
+            "v": "0.500000 0.500000",
+            "tag": "0_general",
+            "t": "f2 0.0 1.0"
+          },
+          "blendMode": {
+            "o": 2,
+            "v": "Alpha",
+            "tag": "0_general",
+            "t": "_child Alpha PreMulAlpha Screen Add AddAlpha"
+          },
+          "_name": "Motion Blur Effect",
+          "anchorY": {
+            "o": 5,
+            "v": "unset",
+            "tag": "0_general",
+            "t": "sel unset start center end"
+          },
+          "scaleIsUniform": {
+            "o": 8,
+            "v": 0,
+            "tag": "0_general",
+            "t": "b"
+          },
+          "ver": "10",
+          "anchorX": {
+            "o": 4,
+            "v": "unset",
+            "tag": "0_general",
+            "t": "sel unset start center end"
+          },
+          "v": "MotionBlurEffect",
+          "blurAmountMultiplier": {
+            "o": 18,
+            "v": "Constant 0.0 1.0",
+            "tag": "2_motionBlur",
+            "t": "mvarf 0.0 2.0"
+          },
+          "objType": "MotionBlurEffect",
+          "measureRot": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 12,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "measureScale": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 10,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "MeasurePos": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing BeatCamShakeMore BeatCamShakeLess BeatRandomShake ConstantShakeMore ConstantShake TrackPosition"
+            },
+            "o": 6,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "_id": {
+            "o": 0,
+            "v": 228,
+            "tag": "",
+            "t": "ih"
+          },
+          "color": {
+            "o": 14,
+            "v": -1,
+            "tag": "1_appearance",
+            "t": "crgb"
+          },
+          "relativeMotionMode": {
+            "o": 20,
+            "v": 0,
+            "tag": "2_motionBlur",
+            "t": "b"
+          },
+          "rotation": {
+            "o": 11,
+            "v": 0,
+            "tag": "0_general",
+            "t": "f 0.0 300.0"
+          },
+          "blendModeContent": {
+            "o": 13,
+            "v": "PreMulAlpha",
+            "tag": "1_appearance",
+            "t": "_child Alpha PreMulAlpha Screen Add AddAlpha"
+          },
+          "showUnblurredContent": {
+            "o": 16,
+            "v": 0,
+            "tag": "1_appearance",
+            "t": "b"
+          },
+          "showUnblurredContentUnder": {
+            "o": 17,
+            "v": 1,
+            "tag": "1_appearance",
+            "t": "b"
+          },
+          "motionSource": {
+            "o": 19,
+            "v": "EffectTransform",
+            "tag": "2_motionBlur",
+            "t": "_child EffectTransform Manual"
+          }
+        }
+      ],
+      "outroFadeDuration": {
+        "o": 2,
+        "v": 0,
+        "tag": "2_introOutro",
+        "t": "f 0.0 10.0"
+      }
+    },
+    {
+      "v": "Composition",
+      "objType": "Composition",
+      "introBlendMode": {
+        "o": 0,
+        "v": "Alpha",
+        "tag": "2_introOutro",
+        "t": "sel Alpha AddAlpha"
+      },
+      "_name": "Composition",
+      "introFadeDuration": {
+        "o": 1,
+        "v": 0,
+        "tag": "2_introOutro",
+        "t": "f 0.0 10.0"
+      },
+      "ver": "10",
+      "introFadeColor": {
+        "o": 3,
+        "v": -553648128,
+        "tag": "2_introOutro",
+        "t": "crgba"
+      },
+      "elements": [
+        {
+          "generatedAlbumArtHintNoText": {
+            "o": 17,
+            "v": 0,
+            "tag": "generatedAlbumArt",
+            "t": "b"
+          },
+          "position": {
+            "o": 3,
+            "v": "0.500000 0.550000",
+            "tag": "0_general",
+            "t": "f2 -1.0 1.0"
+          },
+          "scale": {
+            "o": 9,
+            "v": "0.850000 0.850000",
+            "tag": "0_general",
+            "t": "f2 0.0 2.0"
+          },
+          "ColorTo": {
+            "o": 29,
+            "v": "0.000000 0.000000 1.000000 0.964706",
+            "tag": "2_color",
+            "t": "chsla4f"
+          },
+          "visible": {
+            "o": 1,
+            "v": 1,
+            "tag": "0_general",
+            "t": "b"
+          },
+          "blendMode": {
+            "o": 2,
+            "v": "Alpha",
+            "tag": "0_general",
+            "t": "_child Alpha PreMulAlpha Screen Add AddAlpha"
+          },
+          "keepAspectRatio": {
+            "o": 26,
+            "v": 0,
+            "tag": "1_image",
+            "t": "b"
+          },
+          "generatedAlbumArtHintForceGen": {
+            "o": 18,
+            "v": 0,
+            "tag": "generatedAlbumArt",
+            "t": "b"
+          },
+          "_name": "Image",
+          "generatedAlbumArtHint": {
+            "o": 15,
+            "v": 0,
+            "tag": "generatedAlbumArt",
+            "t": "ih 0 7"
+          },
+          "transparencyStrength": {
+            "o": 24,
+            "v": 1,
+            "tag": "2_ColorKey",
+            "t": "f 0.0 4.0"
+          },
+          "ver": "10",
+          "customImage": {
+            "o": 13,
+            "v": "content:\/\/com.android.providers.media.documents\/document\/image%3A483736",
+            "tag": "1_image",
+            "t": "img internalres:white internalres:black internalres:particle_circle_blur4 internalres:vignette80 internalres:rainbow128 internalres:particle_blur01_more internalres:lens_flare internalres:lens_flare_2 composition:0"
+          },
+          "blurEnabled": {
+            "o": 31,
+            "v": 0,
+            "tag": "blur",
+            "t": "b"
+          },
+          "MaskImage": {
+            "o": 35,
+            "v": "",
+            "tag": "1_image",
+            "t": "img internalres:transparent internalres:white internalres:black internalres:particle_circle_blur4 internalres:particle_blur01 internalres:particle_blur_inv internalres:vignette80 composition:0"
+          },
+          "objType": "Image",
+          "keepAspectRatioAndCropToFit": {
+            "o": 20,
+            "v": 1,
+            "tag": "1_image",
+            "t": "b"
+          },
+          "measureRot": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 12,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "measureScale": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 10,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "_id": {
+            "o": 0,
+            "v": 230,
+            "tag": "",
+            "t": "ih"
+          },
+          "generatedAlbumArtHintShiftHue": {
+            "o": 16,
+            "v": 0,
+            "tag": "generatedAlbumArt",
+            "t": "b"
+          },
+          "rotation": {
+            "o": 11,
+            "v": 0,
+            "tag": "0_general",
+            "t": "f 0.0 300.0"
+          },
+          "colorKey": {
+            "o": 23,
+            "v": -16711936,
+            "tag": "2_ColorKey",
+            "t": "crgb_hl"
+          },
+          "opacityStrength": {
+            "o": 25,
+            "v": 1,
+            "tag": "2_ColorKey",
+            "t": "f 0.0 4.0"
+          },
+          "autoDetectColorKey": {
+            "o": 22,
+            "v": 0,
+            "tag": "2_ColorKey",
+            "t": "b"
+          },
+          "alignmentPosition": {
+            "o": 7,
+            "v": "0.500000 0.500000",
+            "tag": "0_general",
+            "t": "f2 0.0 1.0"
+          },
+          "maskMode": {
+            "o": 36,
+            "v": "Transparency",
+            "tag": "1_image",
+            "t": "sel Transparency TransparencyAndBlacks TransparencyAndWhites InvertedTransparency"
+          },
+          "colorKeyEnabled": {
+            "o": 21,
+            "v": 0,
+            "tag": "2_ColorKey",
+            "t": "b"
+          },
+          "anchorY": {
+            "o": 5,
+            "v": "unset",
+            "tag": "0_general",
+            "t": "sel unset start center end"
+          },
+          "scaleIsUniform": {
+            "o": 8,
+            "v": 1,
+            "tag": "0_general",
+            "t": "b"
+          },
+          "anchorX": {
+            "o": 4,
+            "v": "unset",
+            "tag": "0_general",
+            "t": "sel unset start center end"
+          },
+          "blurredBorder": {
+            "o": 27,
+            "v": 1,
+            "tag": "1_image",
+            "t": "b"
+          },
+          "Color": {
+            "o": 28,
+            "v": "0.000000 0.000000 1.000000 1.000000",
+            "tag": "2_color",
+            "t": "chsla4f"
+          },
+          "MeasureColorBlend": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Beat",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 30,
+            "v": "",
+            "t": "_child",
+            "A": {
+              "o": 1,
+              "v": 2,
+              "hint": "X Amount",
+              "t": "f 0.0 1.0",
+              "tag": "misc"
+            },
+            "B": {
+              "o": 2,
+              "v": 2,
+              "hint": "Y Amount",
+              "t": "f 0.0 1.0",
+              "tag": "misc"
+            },
+            "tag": "2_color"
+          },
+          "Shape": {
+            "o": 34,
+            "v": "None",
+            "tag": "1_image",
+            "t": "_child None Circle SidedPolygon Letter"
+          },
+          "v": "Image",
+          "MeasurePos": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing BeatCamShakeMore BeatCamShakeLess BeatRandomShake ConstantShakeMore ConstantShake TrackPosition"
+            },
+            "o": 6,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "blurRadius": {
+            "o": 33,
+            "v": 7,
+            "tag": "blur",
+            "t": "i 1 25"
+          },
+          "blurDivider": {
+            "o": 32,
+            "v": 7,
+            "tag": "blur",
+            "t": "i 0 10"
+          },
+          "measureAnimationSpeed": {
+            "measureWhat": {
+              "o": 0,
+              "v": "TotalTimeAndBeat",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition"
+            },
+            "o": 14,
+            "v": "",
+            "t": "_child",
+            "A": {
+              "o": 1,
+              "v": 0.5,
+              "hint": "Speed",
+              "t": "f 0.0 2.0",
+              "tag": "misc"
+            },
+            "B": {
+              "o": 2,
+              "v": 0.5,
+              "hint": "Beat Amount",
+              "t": "f 0.0 2.0",
+              "tag": "misc"
+            },
+            "tag": "1_image"
+          },
+          "generatedAlbumArtColor": {
+            "o": 19,
+            "v": -1,
+            "tag": "generatedAlbumArt",
+            "t": "crgba"
+          }
+        }
+      ],
+      "outroFadeDuration": {
+        "o": 2,
+        "v": 0,
+        "tag": "2_introOutro",
+        "t": "f 0.0 10.0"
+      }
+    },
+    {
+      "v": "Composition",
+      "objType": "Composition",
+      "introBlendMode": {
+        "o": 0,
+        "v": "Alpha",
+        "tag": "2_introOutro",
+        "t": "sel Alpha AddAlpha"
+      },
+      "_name": "Composition",
+      "introFadeDuration": {
+        "o": 1,
+        "v": 0,
+        "tag": "2_introOutro",
+        "t": "f 0.0 10.0"
+      },
+      "ver": "10",
+      "introFadeColor": {
+        "o": 3,
+        "v": -553648128,
+        "tag": "2_introOutro",
+        "t": "crgba"
+      },
+      "elements": [
+        {
+          "position": {
+            "o": 3,
+            "v": "0.500000 0.500000",
+            "tag": "0_general",
+            "t": "f2 -1.0 1.0"
+          },
+          "scale": {
+            "o": 9,
+            "v": "1.000000 1.000000",
+            "tag": "0_general",
+            "t": "f2 0.0 2.0"
+          },
+          "visible": {
+            "o": 1,
+            "v": 1,
+            "tag": "0_general",
+            "t": "b"
+          },
+          "blendMode": {
+            "o": 2,
+            "v": "PreMulAlpha",
+            "tag": "0_general",
+            "t": "_child Alpha PreMulAlpha Screen Add AddAlpha"
+          },
+          "splitColor2": {
+            "o": 22,
+            "v": -16711920,
+            "tag": "2_splitEffect",
+            "t": "crgb"
+          },
+          "splitColor1": {
+            "o": 21,
+            "v": -1,
+            "tag": "2_splitEffect",
+            "t": "crgb"
+          },
+          "splitColor0": {
+            "o": 20,
+            "v": -16711897,
+            "tag": "2_splitEffect",
+            "t": "crgb"
+          },
+          "_name": "Rgb Split",
+          "splitAmount": {
+            "o": 19,
+            "v": "BeatRandomShake 0.5 0.5",
+            "tag": "2_splitEffect",
+            "t": "mvarf2 -0.5 0.5"
+          },
+          "ver": "10",
+          "objType": "RgbSplitEffect",
+          "measureRot": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 12,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "measureScale": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 10,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "_id": {
+            "o": 0,
+            "v": 231,
+            "tag": "",
+            "t": "ih"
+          },
+          "rotation": {
+            "o": 11,
+            "v": 0,
+            "tag": "0_general",
+            "t": "f 0.0 300.0"
+          },
+          "showUnblurredContent": {
+            "o": 16,
+            "v": 1,
+            "tag": "1_appearance",
+            "t": "b"
+          },
+          "splitMultiplier": {
+            "o": 18,
+            "v": "Constant 0.45000002 6.0",
+            "tag": "2_splitEffect",
+            "t": "mvarf 0.0 6.0"
+          },
+          "targetImage": {
+            "o": 15,
+            "v": "composition:1",
+            "tag": "1_appearance",
+            "t": "img composition:0"
+          },
+          "alignmentPosition": {
+            "o": 7,
+            "v": "0.500000 0.500000",
+            "tag": "0_general",
+            "t": "f2 0.0 1.0"
+          },
+          "anchorY": {
+            "o": 5,
+            "v": "unset",
+            "tag": "0_general",
+            "t": "sel unset start center end"
+          },
+          "scaleIsUniform": {
+            "o": 8,
+            "v": 0,
+            "tag": "0_general",
+            "t": "b"
+          },
+          "anchorX": {
+            "o": 4,
+            "v": "unset",
+            "tag": "0_general",
+            "t": "sel unset start center end"
+          },
+          "v": "RgbSplitEffect",
+          "MeasurePos": {
+            "measureWhat": {
+              "o": 0,
+              "v": "BeatRandomShake",
+              "tag": "misc",
+              "t": "_child Nothing BeatCamShakeMore BeatCamShakeLess BeatRandomShake ConstantShakeMore ConstantShake TrackPosition"
+            },
+            "o": 6,
+            "v": "",
+            "t": "_child",
+            "A": {
+              "o": 1,
+              "v": 0.30000001192092896,
+              "hint": "Amount",
+              "t": "f 0.0 2.0",
+              "tag": "misc"
+            },
+            "B": {
+              "o": 2,
+              "v": 1,
+              "hint": "Speed",
+              "t": "f 0.0 2.0",
+              "tag": "misc"
+            },
+            "tag": "0_general"
+          },
+          "color": {
+            "o": 14,
+            "v": -1,
+            "tag": "1_appearance",
+            "t": "crgb"
+          },
+          "blendModeContent": {
+            "o": 13,
+            "v": "PreMulAlpha",
+            "tag": "1_appearance",
+            "t": "_child Alpha PreMulAlpha Screen Add AddAlpha"
+          },
+          "showUnblurredContentUnder": {
+            "o": 17,
+            "v": 1,
+            "tag": "1_appearance",
+            "t": "b"
+          }
+        },
+        {
+          "generatedAlbumArtHintNoText": {
+            "o": 17,
+            "v": 0,
+            "tag": "generatedAlbumArt",
+            "t": "b"
+          },
+          "position": {
+            "o": 3,
+            "v": "0.300000 0.200000",
+            "tag": "0_general",
+            "t": "f2 -1.0 1.0"
+          },
+          "scale": {
+            "o": 9,
+            "v": "0.600000 0.600000",
+            "tag": "0_general",
+            "t": "f2 0.0 2.0"
+          },
+          "ColorTo": {
+            "o": 29,
+            "v": "1.000000 1.000000 1.000000 1.000000",
+            "tag": "2_color",
+            "t": "chsla4f"
+          },
+          "visible": {
+            "o": 1,
+            "v": 0,
+            "tag": "0_general",
+            "t": "b"
+          },
+          "blendMode": {
+            "o": 2,
+            "v": "Alpha",
+            "tag": "0_general",
+            "t": "_child Alpha PreMulAlpha Screen Add AddAlpha"
+          },
+          "keepAspectRatio": {
+            "o": 26,
+            "v": 0,
+            "tag": "1_image",
+            "t": "b"
+          },
+          "generatedAlbumArtHintForceGen": {
+            "o": 18,
+            "v": 0,
+            "tag": "generatedAlbumArt",
+            "t": "b"
+          },
+          "_name": "Image",
+          "generatedAlbumArtHint": {
+            "o": 15,
+            "v": 0,
+            "tag": "generatedAlbumArt",
+            "t": "ih 0 7"
+          },
+          "transparencyStrength": {
+            "o": 24,
+            "v": 1,
+            "tag": "2_ColorKey",
+            "t": "f 0.0 4.0"
+          },
+          "ver": "10",
+          "customImage": {
+            "o": 13,
+            "v": "content:\/\/com.android.providers.media.documents\/document\/image%3A480519",
+            "tag": "1_image",
+            "t": "img internalres:white internalres:black internalres:particle_circle_blur4 internalres:vignette80 internalres:rainbow128 internalres:particle_blur01_more internalres:lens_flare internalres:lens_flare_2 composition:0"
+          },
+          "blurEnabled": {
+            "o": 31,
+            "v": 0,
+            "tag": "blur",
+            "t": "b"
+          },
+          "MaskImage": {
+            "o": 35,
+            "v": "",
+            "tag": "1_image",
+            "t": "img internalres:transparent internalres:white internalres:black internalres:particle_circle_blur4 internalres:particle_blur01 internalres:particle_blur_inv internalres:vignette80 composition:0"
+          },
+          "objType": "Image",
+          "keepAspectRatioAndCropToFit": {
+            "o": 20,
+            "v": 1,
+            "tag": "1_image",
+            "t": "b"
+          },
+          "measureRot": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 12,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "measureScale": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 10,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "_id": {
+            "o": 0,
+            "v": 235,
+            "tag": "",
+            "t": "ih"
+          },
+          "generatedAlbumArtHintShiftHue": {
+            "o": 16,
+            "v": 0,
+            "tag": "generatedAlbumArt",
+            "t": "b"
+          },
+          "rotation": {
+            "o": 11,
+            "v": 0,
+            "tag": "0_general",
+            "t": "f 0.0 300.0"
+          },
+          "colorKey": {
+            "o": 23,
+            "v": -1,
+            "tag": "2_ColorKey",
+            "t": "crgb_hl"
+          },
+          "opacityStrength": {
+            "o": 25,
+            "v": 4,
+            "tag": "2_ColorKey",
+            "t": "f 0.0 4.0"
+          },
+          "autoDetectColorKey": {
+            "o": 22,
+            "v": 0,
+            "tag": "2_ColorKey",
+            "t": "b"
+          },
+          "alignmentPosition": {
+            "o": 7,
+            "v": "0.500000 0.500000",
+            "tag": "0_general",
+            "t": "f2 0.0 1.0"
+          },
+          "maskMode": {
+            "o": 36,
+            "v": "Transparency",
+            "tag": "1_image",
+            "t": "sel Transparency TransparencyAndBlacks TransparencyAndWhites InvertedTransparency"
+          },
+          "colorKeyEnabled": {
+            "o": 21,
+            "v": 0,
+            "tag": "2_ColorKey",
+            "t": "b"
+          },
+          "anchorY": {
+            "o": 5,
+            "v": "unset",
+            "tag": "0_general",
+            "t": "sel unset start center end"
+          },
+          "scaleIsUniform": {
+            "o": 8,
+            "v": 1,
+            "tag": "0_general",
+            "t": "b"
+          },
+          "anchorX": {
+            "o": 4,
+            "v": "unset",
+            "tag": "0_general",
+            "t": "sel unset start center end"
+          },
+          "blurredBorder": {
+            "o": 27,
+            "v": 1,
+            "tag": "1_image",
+            "t": "b"
+          },
+          "Color": {
+            "o": 28,
+            "v": "1.000000 1.000000 1.000000 1.000000",
+            "tag": "2_color",
+            "t": "chsla4f"
+          },
+          "MeasureColorBlend": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition BeatRandomShake BeatCamShakeRotMore BeatCamShakeRotLess ConstantShakeRotMore ConstantShakeRotLess"
+            },
+            "o": 30,
+            "v": "",
+            "t": "_child",
+            "tag": "2_color"
+          },
+          "Shape": {
+            "o": 34,
+            "v": "None",
+            "tag": "1_image",
+            "t": "_child None Circle SidedPolygon Letter"
+          },
+          "v": "Image",
+          "MeasurePos": {
+            "measureWhat": {
+              "o": 0,
+              "v": "Nothing",
+              "tag": "misc",
+              "t": "_child Nothing BeatCamShakeMore BeatCamShakeLess BeatRandomShake ConstantShakeMore ConstantShake TrackPosition"
+            },
+            "o": 6,
+            "v": "",
+            "t": "_child",
+            "tag": "0_general"
+          },
+          "blurRadius": {
+            "o": 33,
+            "v": 7,
+            "tag": "blur",
+            "t": "i 1 25"
+          },
+          "blurDivider": {
+            "o": 32,
+            "v": 5,
+            "tag": "blur",
+            "t": "i 0 10"
+          },
+          "measureAnimationSpeed": {
+            "measureWhat": {
+              "o": 0,
+              "v": "TotalTime",
+              "tag": "misc",
+              "t": "_child Nothing Beat TotalTime TotalTimeBackward TotalTimeWhenPlaying TotalTimeAndBeat TrackPosition"
+            },
+            "o": 14,
+            "v": "",
+            "t": "_child",
+            "A": {
+              "o": 1,
+              "v": 1,
+              "hint": "X Speed",
+              "t": "f 0.0 2.0",
+              "tag": "misc"
+            },
+            "B": {
+              "o": 2,
+              "v": 1,
+              "hint": "Y Speed",
+              "t": "f 0.0 2.0",
+              "tag": "misc"
+            },
+            "tag": "1_image"
+          },
+          "generatedAlbumArtColor": {
+            "o": 19,
+            "v": -1,
+            "tag": "generatedAlbumArt",
+            "t": "crgba"
+          }
+        }
+      ],
+      "outroFadeDuration": {
+        "o": 2,
+        "v": 0,
+        "tag": "2_introOutro",
+        "t": "f 0.0 10.0"
+      }
+    }
+  ],
+  "objType": "Root",
+  "ver": "10"
+}
