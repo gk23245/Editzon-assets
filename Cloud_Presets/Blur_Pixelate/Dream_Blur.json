@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Dream_Blur",
+  "durationMs": 2000,
+  "intensity": 0.515,
+  "parameters": {
+    "blurMode": "gaussian",
+    "angleDegrees": 0,
+    "amount": 0.515,
+    "easing": "easeInOut"
+  }
+}

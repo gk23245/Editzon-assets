@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Winter_Blue",
+  "durationMs": 2000,
+  "intensity": 0.515,
+  "parameters": {
+    "rgbGain": [
+      0.84,
+      0.98,
+      1.2
+    ],
+    "contrast": 1.08,
+    "saturation": 1.05,
+    "effectId": "Winter_Blue",
+    "easing": "easeInOut"
+  }
+}

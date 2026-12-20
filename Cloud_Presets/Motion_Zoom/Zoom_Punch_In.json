@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "type": "Motion_Zoom",
+  "name": "Zoom_Punch_In",
+  "durationMs": 250,
+  "intensity": 0.28,
+  "parameters": {
+    "motionId": "in",
+    "zoom": 1.087,
+    "centerX": 0.5,
+    "centerY": 0.5,
+    "rotationDegrees": 0,
+    "amount": 0.28,
+    "easing": "easeInOut"
+  }
+}

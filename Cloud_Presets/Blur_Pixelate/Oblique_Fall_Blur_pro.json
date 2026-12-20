@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Oblique_Fall_Blur_pro",
+  "durationMs": 1000,
+  "intensity": 0.421,
+  "parameters": {
+    "blurMode": "direction",
+    "angleDegrees": 135,
+    "amount": 0.421,
+    "easing": "easeInOut"
+  }
+}

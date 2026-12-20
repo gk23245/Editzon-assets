@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "Scanline_CRT",
+  "durationMs": 2000,
+  "intensity": 0.797,
+  "parameters": {
+    "effectId": "scanline",
+    "amount": 0.797,
+    "intensityKeyframes": [
+      {
+        "time": 0,
+        "value": 0
+      },
+      {
+        "time": 0.5,
+        "value": 0.797
+      },
+      {
+        "time": 1,
+        "value": 0
+      }
+    ],
+    "easing": "easeInOut"
+  }
+}

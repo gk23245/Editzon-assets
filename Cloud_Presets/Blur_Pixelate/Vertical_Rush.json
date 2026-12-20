@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Vertical_Rush",
+  "durationMs": 1000,
+  "intensity": 0.703,
+  "parameters": {
+    "blurMode": "direction",
+    "angleDegrees": 90,
+    "amount": 0.703,
+    "easing": "easeInOut"
+  }
+}

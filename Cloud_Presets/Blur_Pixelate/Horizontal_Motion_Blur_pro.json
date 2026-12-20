@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Horizontal_Motion_Blur_pro",
+  "durationMs": 250,
+  "intensity": 0.28,
+  "parameters": {
+    "blurMode": "direction",
+    "angleDegrees": 0,
+    "amount": 0.28,
+    "easing": "easeInOut"
+  }
+}

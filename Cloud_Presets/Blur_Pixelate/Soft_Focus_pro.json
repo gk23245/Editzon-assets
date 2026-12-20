@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Soft_Focus_pro",
+  "durationMs": 1500,
+  "intensity": 0.468,
+  "parameters": {
+    "blurMode": "gaussian",
+    "angleDegrees": 0,
+    "amount": 0.468,
+    "easing": "easeInOut"
+  }
+}

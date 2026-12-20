@@ -1,23 +1,22 @@
 # Editzon Asset Store
 
-1000 assets · 350 FREE · 650 PRO.
-
-The PRO suffix controls store presentation only. All assets retain the licenses listed in the catalog.
-
-## Catalog
-
-Use `editzon_catalog.json` or `store_manifest.json`. Paths are relative to the repository root. Each entry includes the asset path, thumbnail, optional animated/video preview, license, source and PRO flag.
+360 assets · 126 FREE · 234 PRO
 
 ## Categories
 
-- fonts: 120
-- sfx: 250
-- background_music: 120
-- stickers: 350
-- cloud_presets: 160
+- Background_Music: 40
+- Cloud_Presets: 60
+- Fonts: 60
+- SFX: 80
+- Stickers: 120
 
-## Licensing
+## Catalog
 
-See ASSETS_LICENSE_LOG.md for the removed paths and per-asset source records. Google Fonts are distributed under SIL OFL 1.1, Kenney audio under CC0, and original procedural assets under CC0. License texts are included in Licenses. Old Git history is unchanged and may contain previously unverified files.
+Use `editzon_catalog.json` or `store_manifest.json`. Paths are relative to the repository root.
+Each entry includes a thumbnail, source, license, author and PRO presentation flag. The PRO flag does not change the original license.
 
-Cloud preset JSON uses the repository's documented schema version 1. App integration has not been tested.
+## Credits
+
+See `ASSETS_LICENSE_LOG.md` for attribution and source links. CC BY assets require attribution, including when used in exported videos. License texts are in `Licenses/`.
+Creator Pack badges use Microsoft Fluent artwork with original typography. Noto animations are CC BY 4.0. Preset thumbnails use NASA/JPL-Caltech imagery.
+Preset data uses the existing repository schema with additional descriptive parameters. App support for those parameters has not been tested.

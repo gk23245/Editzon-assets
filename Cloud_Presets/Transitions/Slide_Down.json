@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Slide_Down",
+  "durationMs": 250,
+  "intensity": 0.562,
+  "parameters": {
+    "transitionId": "down",
+    "amount": 0.562,
+    "easing": "easeInOut"
+  }
+}

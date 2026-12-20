@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "type": "Motion_Zoom",
+  "name": "Tilt_Up_pro",
+  "durationMs": 2000,
+  "intensity": 0.515,
+  "parameters": {
+    "motionId": "up",
+    "zoom": 1.35,
+    "centerX": 0.5,
+    "centerY": 0.422,
+    "rotationDegrees": 0,
+    "amount": 0.515,
+    "easing": "easeInOut"
+  }
+}

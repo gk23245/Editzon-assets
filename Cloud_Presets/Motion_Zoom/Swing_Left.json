@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "type": "Motion_Zoom",
+  "name": "Swing_Left",
+  "durationMs": 500,
+  "intensity": 0.609,
+  "parameters": {
+    "motionId": "swing",
+    "zoom": 1.23,
+    "centerX": 0.5,
+    "centerY": 0.5,
+    "rotationDegrees": 8.45,
+    "amount": 0.609,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Amber_Fade",
+  "durationMs": 1000,
+  "intensity": 0.703,
+  "parameters": {
+    "rgbGain": [
+      1.15,
+      1.03,
+      0.83
+    ],
+    "contrast": 0.82,
+    "saturation": 0.76,
+    "effectId": "Amber_Fade",
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "type": "Motion_Zoom",
+  "name": "Slow_Push_In_pro",
+  "durationMs": 500,
+  "intensity": 0.327,
+  "parameters": {
+    "motionId": "in",
+    "zoom": 1.102,
+    "centerX": 0.5,
+    "centerY": 0.5,
+    "rotationDegrees": 0,
+    "amount": 0.327,
+    "easing": "easeInOut"
+  }
+}

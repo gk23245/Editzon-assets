@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Oblique_Rise_Blur_pro",
+  "durationMs": 750,
+  "intensity": 0.374,
+  "parameters": {
+    "blurMode": "direction",
+    "angleDegrees": 45,
+    "amount": 0.374,
+    "easing": "easeInOut"
+  }
+}

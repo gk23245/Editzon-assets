@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Horizontal_Wipe_pro",
+  "durationMs": 2000,
+  "intensity": 0.797,
+  "parameters": {
+    "transitionId": "wipe",
+    "amount": 0.797,
+    "easing": "easeInOut"
+  }
+}

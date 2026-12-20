@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Block_Pixelate_pro",
+  "durationMs": 500,
+  "intensity": 0.609,
+  "parameters": {
+    "blurMode": "pixel",
+    "angleDegrees": 0,
+    "amount": 0.609,
+    "easing": "easeInOut"
+  }
+}

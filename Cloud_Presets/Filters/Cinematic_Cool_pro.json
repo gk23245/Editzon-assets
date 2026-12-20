@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Cinematic_Cool_pro",
+  "durationMs": 1000,
+  "intensity": 0.421,
+  "parameters": {
+    "rgbGain": [
+      0.88,
+      1.0,
+      1.15
+    ],
+    "contrast": 1.14,
+    "saturation": 0.94,
+    "effectId": "Cinematic_Cool",
+    "easing": "easeInOut"
+  }
+}
