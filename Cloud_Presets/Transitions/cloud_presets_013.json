@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "cloud_presets_013",
+  "durationMs": 1000,
+  "intensity": 0.37,
+  "parameters": {
+    "angleDegrees": 135,
+    "amount": 0.57,
+    "easing": "linear"
+  }
+}

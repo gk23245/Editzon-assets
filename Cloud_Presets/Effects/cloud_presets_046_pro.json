@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "cloud_presets_046_pro",
+  "durationMs": 750,
+  "intensity": 0.48,
+  "parameters": {
+    "angleDegrees": 45,
+    "amount": 0.16,
+    "easing": "easeIn"
+  }
+}

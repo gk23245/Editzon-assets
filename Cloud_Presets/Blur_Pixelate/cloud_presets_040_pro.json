@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "cloud_presets_040_pro",
+  "durationMs": 500,
+  "intensity": 0.36,
+  "parameters": {
+    "angleDegrees": 0,
+    "amount": 0.24,
+    "easing": "easeIn"
+  }
+}
