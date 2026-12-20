@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "Dark_Corners_pro",
+  "durationMs": 1500,
+  "intensity": 0.87,
+  "parameters": {
+    "effectId": "vignette",
+    "amount": 0.87,
+    "intensityKeyframes": [
+      {
+        "time": 0,
+        "value": 0
+      },
+      {
+        "time": 0.5,
+        "value": 0.87
+      },
+      {
+        "time": 1,
+        "value": 0
+      }
+    ],
+    "easing": "easeInOut"
+  }
+}

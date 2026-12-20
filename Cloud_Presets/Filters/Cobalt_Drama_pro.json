@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Cobalt_Drama_pro",
+  "durationMs": 750,
+  "intensity": 0.776,
+  "parameters": {
+    "rgbGain": [
+      0.85,
+      0.96,
+      1.18
+    ],
+    "contrast": 1.28,
+    "saturation": 1.12,
+    "effectId": "Cobalt_Drama",
+    "easing": "easeInOut"
+  }
+}

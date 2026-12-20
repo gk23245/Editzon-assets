@@ -46,6 +46,46 @@ NASA PIA12348 sample imagery is used only for preset thumbnails. Credit NASA/JPL
 - `Background_Music/Studio_Music/Make_Money_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/funk-collection — Make Money by Holizna
 - `Background_Music/Studio_Music/Morning_Coffee.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Morning Coffee by Holizna
 - `Background_Music/Studio_Music/Nocturnal_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/horror-beats-collection — Nocturnal by Holizna
+- `Background_Music/Studio_Music/NPC_Theme.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/happy-chiptunes-collection — NPC Theme by Holizna
+- `Background_Music/Studio_Music/Pretty_Little_Lies_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Pretty Little Lies by Holizna
+- `Background_Music/Studio_Music/Ramen_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Ramen by Holizna
+- `Background_Music/Studio_Music/Shadow_Self.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/horror-beats-collection — Shadow Self by Holizna
+- `Background_Music/Studio_Music/Sleep_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/funk-collection — Sleep by Holizna
+- `Background_Music/Studio_Music/Snow_Drift_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Snow Drift by Holizna
+- `Background_Music/Studio_Music/So_Broke.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — So Broke by Holizna
+- `Background_Music/Studio_Music/Someones_In_The_Attic_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/horror-beats-collection — Someones In The Attic by Holizna
+- `Background_Music/Studio_Music/Something_In_the_Air_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Something In the Air by Holizna
+- `Background_Music/Studio_Music/Strange_Brew.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/horror-beats-collection — Strange Brew by Holizna
+- `Background_Music/Studio_Music/Sunny_Afternoon_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/happy-chiptunes-collection — Sunny Afternoon by Holizna
+- `Background_Music/Studio_Music/Tension_In_The_Air_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/horror-beats-collection — Tension In The Air by Holizna
+- `Background_Music/Studio_Music/Tragedy_Waiting_To_Happen.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/horror-beats-collection — Tragedy Waiting To Happen by Holizna
+- `Background_Music/Studio_Music/transcendental_earth_people_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/happy-pop-electronic-collection — transcendental earth people by Holizna
+- `Background_Music/Studio_Music/Vintage_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Vintage by Holizna
+- `Background_Music/Studio_Music/Waves.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Waves by Holizna
+- `Background_Music/Studio_Music/Whatever_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Whatever by Holizna
+- `Background_Music/Studio_Music/Where_It_s_Safe_pro.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/happy-chiptunes-collection — Where It's Safe by Holizna
+- `Background_Music/Studio_Music/Windows_Down.mp3` — Holizna — CC0-1.0 — https://opengameart.org/content/lo-fi-and-chill-collection — Windows Down by Holizna
+- `Background_Music/Studio_Music/Empty_Stretch_pro.mp3` — Zane Little Music — CC0-1.0 — https://opengameart.org/content/empty-stretch — Empty Stretch by Zane Little Music
+- `Background_Music/Studio_Music/Energy_Storm.mp3` — iamoneabe — CC0-1.0 — https://opengameart.org/content/energy-storm — Energy Storm by iamoneabe
+- `Background_Music/Studio_Music/Epic_Trial_pro.mp3` — Eldritch Grim — CC0-1.0 — https://opengameart.org/content/epic-trial — Epic Trial by Eldritch Grim
+- `Background_Music/Studio_Music/Evil_Laughs_Pack_pro.mp3` — Eldritch Grim — CC0-1.0 — https://opengameart.org/content/evil-laughs-pack — Evil Laughs Pack by Eldritch Grim
+- `Background_Music/Studio_Music/Exploring.mp3` — EZduzziteh — CC0-1.0 — https://opengameart.org/content/exploring — Exploring by EZduzziteh
+- `Background_Music/Studio_Music/Factory_pro.mp3` — tamesu — CC0-1.0 — https://opengameart.org/content/factory-0 — Factory by tamesu
+- `Background_Music/Studio_Music/Fever_Stadium_pro.mp3` — MintoDog — CC0-1.0 — https://opengameart.org/content/fever-stadium — Fever Stadium by MintoDog
+- `Background_Music/Studio_Music/Finish_Line_Stinger.mp3` — SterlingRay — CC0-1.0 — https://opengameart.org/content/finish-line-stinger — Finish Line Stinger by SterlingRay
+- `Background_Music/Studio_Music/Flashback_pro.mp3` — byzmod3d — CC0-1.0 — https://opengameart.org/content/flashback-0 — Flashback by byzmod3d
+- `Background_Music/Studio_Music/Foreboding_Pixels_pro.mp3` — Sorth — CC0-1.0 — https://opengameart.org/content/foreboding-pixels — Foreboding Pixels by Sorth
+- `Background_Music/Studio_Music/Forest_Stage.mp3` — MintoDog — CC0-1.0 — https://opengameart.org/content/forest-stage — Forest Stage by MintoDog
+- `Background_Music/Studio_Music/Fort_Fairy_pro.mp3` — iamoneabe — CC0-1.0 — https://opengameart.org/content/fort-fairy — Fort Fairy by iamoneabe
+- `Background_Music/Studio_Music/Freeway_Fumes_pro.mp3` — Zane Little Music — CC0-1.0 — https://opengameart.org/content/freeway-fumes — Freeway Fumes by Zane Little Music
+- `Background_Music/Studio_Music/Game_Emulation.mp3` — iamoneabe — CC0-1.0 — https://opengameart.org/content/game-emulation — Game Emulation by iamoneabe
+- `Background_Music/Studio_Music/Game_of_Bones_Pt_I_pro.mp3` — iamoneabe — CC0-1.0 — https://opengameart.org/content/game-of-bones-pt-i — Game of Bones Pt. I by iamoneabe
+- `Background_Music/Studio_Music/Game_of_Bones_Pt_II_pro.mp3` — iamoneabe — CC0-1.0 — https://opengameart.org/content/game-of-bones-pt-ii — Game of Bones Pt. II by iamoneabe
+- `Background_Music/Studio_Music/Garg_Oilers.mp3` — iamoneabe — CC0-1.0 — https://opengameart.org/content/garg-oilers — Garg Oilers by iamoneabe
+- `Background_Music/Studio_Music/Gladiator_s_Lament_Epic_Tragic_Music_pro.mp3` — Sorth — CC0-1.0 — https://opengameart.org/content/gladiators-lament-epic-tragic-music — Gladiator's Lament - Epic Tragic Music by Sorth
+- `Background_Music/Studio_Music/Glo_in_the_dark_pro.mp3` — iamoneabe — CC0-1.0 — https://opengameart.org/content/glo-in-the-dark — Glo in the dark by iamoneabe
+- `Background_Music/Studio_Music/Goofy_Attitude.mp3` — SkyleTheFrench — CC0-1.0 — https://opengameart.org/content/goofy-attitude — Goofy Attitude! by SkyleTheFrench
+- `Background_Music/Studio_Music/Gravity_Turn_pro.mp3` — vitalezzz — CC0-1.0 — https://opengameart.org/content/gravity-turn — Gravity Turn by vitalezzz
 - `Stickers/Fluent_3D/Rocket_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Rocket/3D/rocket_3d.png
 - `Stickers/Fluent_3D/Fire_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Fire/3D/fire_3d.png
 - `Stickers/Fluent_3D/Fire_Engine_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Fire%20engine/3D/fire_engine_3d.png
@@ -116,6 +156,76 @@ NASA PIA12348 sample imagery is used only for preset thumbnails. Credit NASA/JPL
 - `Stickers/Fluent_3D/Left_Right_Arrow_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Left-right%20arrow/3D/left-right_arrow_3d.png
 - `Stickers/Fluent_3D/Mobile_Phone_With_Arrow_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Mobile%20phone%20with%20arrow/3D/mobile_phone_with_arrow_3d.png
 - `Stickers/Fluent_3D/On_Arrow_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/On%21%20arrow/3D/on%21_arrow_3d.png
+- `Stickers/Fluent_3D/Right_Arrow_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Right%20arrow/3D/right_arrow_3d.png
+- `Stickers/Fluent_3D/Right_Arrow_Curving_Down_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Right%20arrow%20curving%20down/3D/right_arrow_curving_down_3d.png
+- `Stickers/Fluent_3D/Right_Arrow_Curving_Left_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Right%20arrow%20curving%20left/3D/right_arrow_curving_left_3d.png
+- `Stickers/Fluent_3D/Right_Arrow_Curving_Up_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Right%20arrow%20curving%20up/3D/right_arrow_curving_up_3d.png
+- `Stickers/Fluent_3D/Soon_Arrow_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Soon%20arrow/3D/soon_arrow_3d.png
+- `Stickers/Fluent_3D/Top_Arrow_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Top%20arrow/3D/top_arrow_3d.png
+- `Stickers/Fluent_3D/Up_Arrow_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Up%20arrow/3D/up_arrow_3d.png
+- `Stickers/Fluent_3D/Up_Down_Arrow_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Up-down%20arrow/3D/up-down_arrow_3d.png
+- `Stickers/Fluent_3D/Up_Left_Arrow_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Up-left%20arrow/3D/up-left_arrow_3d.png
+- `Stickers/Fluent_3D/Up_Right_Arrow_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Up-right%20arrow/3D/up-right_arrow_3d.png
+- `Stickers/Fluent_3D/Custard_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Custard/3D/custard_3d.png
+- `Stickers/Fluent_3D/Dotted_Six_Pointed_Star_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Dotted%20six-pointed%20star/3D/dotted_six-pointed_star_3d.png
+- `Stickers/Fluent_3D/Eight_Pointed_Star_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Eight-pointed%20star/3D/eight-pointed_star_3d.png
+- `Stickers/Fluent_3D/Glowing_Star_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Glowing%20star/3D/glowing_star_3d.png
+- `Stickers/Fluent_3D/Night_With_Stars_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Night%20with%20stars/3D/night_with_stars_3d.png
+- `Stickers/Fluent_3D/Shooting_Star_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Shooting%20star/3D/shooting_star_3d.png
+- `Stickers/Fluent_3D/Star_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Star/3D/star_3d.png
+- `Stickers/Fluent_3D/Star_And_Crescent_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Star%20and%20crescent/3D/star_and_crescent_3d.png
+- `Stickers/Fluent_3D/Star_Of_David_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Star%20of%20david/3D/star_of_david_3d.png
+- `Stickers/Fluent_3D/Star_Struck_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Star-struck/3D/star-struck_3d.png
+- `Stickers/Fluent_3D/Sparkle_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Sparkle/3D/sparkle_3d.png
+- `Stickers/Fluent_3D/Sparkler_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Sparkler/3D/sparkler_3d.png
+- `Stickers/Fluent_3D/Sparkles_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Sparkles/3D/sparkles_3d.png
+- `Stickers/Fluent_3D/Angry_Face_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Angry%20face/3D/angry_face_3d.png
+- `Stickers/Fluent_3D/Angry_Face_With_Horns_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Angry%20face%20with%20horns/3D/angry_face_with_horns_3d.png
+- `Stickers/Fluent_3D/Anguished_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Anguished%20face/3D/anguished_face_3d.png
+- `Stickers/Fluent_3D/Anxious_Face_With_Sweat_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Anxious%20face%20with%20sweat/3D/anxious_face_with_sweat_3d.png
+- `Stickers/Fluent_3D/Astonished_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Astonished%20face/3D/astonished_face_3d.png
+- `Stickers/Fluent_3D/Beaming_Face_With_Smiling_Eyes_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Beaming%20face%20with%20smiling%20eyes/3D/beaming_face_with_smiling_eyes_3d.png
+- `Stickers/Fluent_3D/Cat_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Cat%20face/3D/cat_face_3d.png
+- `Stickers/Fluent_3D/Clown_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Clown%20face/3D/clown_face_3d.png
+- `Stickers/Fluent_3D/Cold_Face_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Cold%20face/3D/cold_face_3d.png
+- `Stickers/Fluent_3D/Confounded_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Confounded%20face/3D/confounded_face_3d.png
+- `Stickers/Fluent_3D/Confused_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Confused%20face/3D/confused_face_3d.png
+- `Stickers/Fluent_3D/Cow_Face_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Cow%20face/3D/cow_face_3d.png
+- `Stickers/Fluent_3D/Cowboy_Hat_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Cowboy%20hat%20face/3D/cowboy_hat_face_3d.png
+- `Stickers/Fluent_3D/Crying_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Crying%20face/3D/crying_face_3d.png
+- `Stickers/Fluent_3D/Disappointed_Face_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Disappointed%20face/3D/disappointed_face_3d.png
+- `Stickers/Fluent_3D/Disguised_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Disguised%20face/3D/disguised_face_3d.png
+- `Stickers/Fluent_3D/Dog_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Dog%20face/3D/dog_face_3d.png
+- `Stickers/Fluent_3D/Dotted_Line_Face_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Dotted%20line%20face/3D/dotted_line_face_3d.png
+- `Stickers/Fluent_3D/Downcast_Face_With_Sweat_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Downcast%20face%20with%20sweat/3D/downcast_face_with_sweat_3d.png
+- `Stickers/Fluent_3D/Dragon_Face_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Dragon%20face/3D/dragon_face_3d.png
+- `Stickers/Fluent_3D/Drooling_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Drooling%20face/3D/drooling_face_3d.png
+- `Stickers/Fluent_3D/Expressionless_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Expressionless%20face/3D/expressionless_face_3d.png
+- `Stickers/Fluent_3D/Face_Blowing_A_Kiss_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20blowing%20a%20kiss/3D/face_blowing_a_kiss_3d.png
+- `Stickers/Fluent_3D/Face_Exhaling_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20exhaling/3D/face_exhaling_3d.png
+- `Stickers/Fluent_3D/Face_Holding_Back_Tears_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20holding%20back%20tears/3D/face_holding_back_tears_3d.png
+- `Stickers/Fluent_3D/Face_In_Clouds_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20in%20clouds/3D/face_in_clouds_3d.png
+- `Stickers/Fluent_3D/Face_Savoring_Food_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20savoring%20food/3D/face_savoring_food_3d.png
+- `Stickers/Fluent_3D/Face_Screaming_In_Fear_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20screaming%20in%20fear/3D/face_screaming_in_fear_3d.png
+- `Stickers/Fluent_3D/Face_Vomiting_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20vomiting/3D/face_vomiting_3d.png
+- `Stickers/Fluent_3D/Face_With_Diagonal_Mouth_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20diagonal%20mouth/3D/face_with_diagonal_mouth_3d.png
+- `Stickers/Fluent_3D/Face_With_Head_Bandage_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20head-bandage/3D/face_with_head-bandage_3d.png
+- `Stickers/Fluent_3D/Face_With_Medical_Mask_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20medical%20mask/3D/face_with_medical_mask_3d.png
+- `Stickers/Fluent_3D/Face_With_Monocle_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20monocle/3D/face_with_monocle_3d.png
+- `Stickers/Fluent_3D/Face_With_Open_Mouth_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20open%20mouth/3D/face_with_open_mouth_3d.png
+- `Stickers/Fluent_3D/Face_With_Peeking_Eye_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20peeking%20eye/3D/face_with_peeking_eye_3d.png
+- `Stickers/Fluent_3D/Face_With_Raised_Eyebrow_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20raised%20eyebrow/3D/face_with_raised_eyebrow_3d.png
+- `Stickers/Fluent_3D/Face_With_Rolling_Eyes_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20rolling%20eyes/3D/face_with_rolling_eyes_3d.png
+- `Stickers/Fluent_3D/Face_With_Spiral_Eyes_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20spiral%20eyes/3D/face_with_spiral_eyes_3d.png
+- `Stickers/Fluent_3D/Face_With_Steam_From_Nose_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20steam%20from%20nose/3D/face_with_steam_from_nose_3d.png
+- `Stickers/Fluent_3D/Face_With_Symbols_On_Mouth_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20symbols%20on%20mouth/3D/face_with_symbols_on_mouth_3d.png
+- `Stickers/Fluent_3D/Face_With_Tears_Of_Joy_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20tears%20of%20joy/3D/face_with_tears_of_joy_3d.png
+- `Stickers/Fluent_3D/Face_With_Thermometer_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20thermometer/3D/face_with_thermometer_3d.png
+- `Stickers/Fluent_3D/Face_With_Tongue_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20with%20tongue/3D/face_with_tongue_3d.png
+- `Stickers/Fluent_3D/Face_Without_Mouth_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Face%20without%20mouth/3D/face_without_mouth_3d.png
+- `Stickers/Fluent_3D/Fearful_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Fearful%20face/3D/fearful_face_3d.png
+- `Stickers/Fluent_3D/First_Quarter_Moon_Face_3D.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/First%20quarter%20moon%20face/3D/first_quarter_moon_face_3d.png
+- `Stickers/Fluent_3D/Flushed_Face_3D_pro.webp` — Microsoft — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Flushed%20face/3D/flushed_face_3d.png
 - `Stickers/Noto_Animated/Fire_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.webp
 - `Stickers/Noto_Animated/Party_Popper_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f389/512.webp
 - `Stickers/Noto_Animated/Rocket_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.webp
@@ -154,6 +264,44 @@ NASA PIA12348 sample imagery is used only for preset thumbnails. Credit NASA/JPL
 - `Stickers/Noto_Animated/Heavy_Black_Heart_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/2764/512.webp
 - `Stickers/Noto_Animated/Trophy_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.webp
 - `Stickers/Noto_Animated/First_Place_Medal_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f947/512.webp
+- `Stickers/Noto_Animated/Direct_Hit_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.webp
+- `Stickers/Noto_Animated/Performing_Arts_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.webp
+- `Stickers/Noto_Animated/Alien_Monster_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f47e/512.webp
+- `Stickers/Noto_Animated/Ghost_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f47b/512.webp
+- `Stickers/Noto_Animated/Unicorn_Face_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f984/512.webp
+- `Stickers/Noto_Animated/Cat_Face_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f431/512.webp
+- `Stickers/Noto_Animated/Butterfly_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f98b/512.webp
+- `Stickers/Noto_Animated/Dolphin_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f42c/512.webp
+- `Stickers/Noto_Animated/Fox_Face_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f98a/512.webp
+- `Stickers/Noto_Animated/Panda_Face_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f43c/512.webp
+- `Stickers/Noto_Animated/Lion_Face_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f981/512.webp
+- `Stickers/Noto_Animated/Honeybee_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f41d/512.webp
+- `Stickers/Noto_Animated/Lizard_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f98e/512.webp
+- `Stickers/Noto_Animated/Earth_Globe_Europe_Africa_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.webp
+- `Stickers/Noto_Animated/Water_Wave_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f30a/512.webp
+- `Stickers/Noto_Animated/Sun_With_Face_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f31e/512.webp
+- `Stickers/Noto_Animated/Cheering_Megaphone_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e3/512.webp
+- `Stickers/Noto_Animated/Gem_Stone_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f48e/512.webp
+- `Stickers/Noto_Animated/Fireworks_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f386/512.webp
+- `Stickers/Noto_Animated/Wrapped_Present_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f381/512.webp
+- `Stickers/Noto_Animated/Balloon_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f388/512.webp
+- `Stickers/Noto_Animated/Slice_Of_Pizza_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f355/512.webp
+- `Stickers/Noto_Animated/Hot_Beverage_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/2615/512.webp
+- `Stickers/Noto_Animated/Bubble_Tea_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f9cb/512.webp
+- `Stickers/Noto_Animated/Grinning_Face_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f600/512.webp
+- `Stickers/Noto_Animated/Smiling_Face_With_Open_Mouth_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f603/512.webp
+- `Stickers/Noto_Animated/Smiling_Face_With_Open_Mouth_And_Smiling_Eyes_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f604/512.webp
+- `Stickers/Noto_Animated/Grinning_Face_With_Smiling_Eyes_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f601/512.webp
+- `Stickers/Noto_Animated/Smiling_Face_With_Open_Mouth_And_Tightly_Closed_Eyes_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f606/512.webp
+- `Stickers/Noto_Animated/Smiling_Face_With_Open_Mouth_And_Cold_Sweat_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f605/512.webp
+- `Stickers/Noto_Animated/Rolling_On_The_Floor_Laughing_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f923/512.webp
+- `Stickers/Noto_Animated/Loudly_Crying_Face_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f62d/512.webp
+- `Stickers/Noto_Animated/Winking_Face_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f609/512.webp
+- `Stickers/Noto_Animated/Kissing_Face_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f617/512.webp
+- `Stickers/Noto_Animated/Kissing_Face_With_Smiling_Eyes_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f619/512.webp
+- `Stickers/Noto_Animated/Kissing_Face_With_Closed_Eyes_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f61a/512.webp
+- `Stickers/Noto_Animated/Melting_Face_Animated.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1fae0/512.webp
+- `Stickers/Noto_Animated/Upside_Down_Face_Animated_pro.webp` — Google — CC-BY-4.0 — https://fonts.gstatic.com/s/e/notoemoji/latest/1f643/512.webp
 - `Stickers/YouTube_Creator_Pack/Subscribe_Red.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Play%20button/3D/play_button_3d.png — Fluent artwork composited with original creator label and gradient
 - `Stickers/YouTube_Creator_Pack/Bell_Notify.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Bell/3D/bell_3d.png — Fluent artwork composited with original creator label and gradient
 - `Stickers/YouTube_Creator_Pack/Like_Blue.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png — Fluent artwork composited with original creator label and gradient
@@ -166,6 +314,18 @@ NASA PIA12348 sample imagery is used only for preset thumbnails. Credit NASA/JPL
 - `Stickers/YouTube_Creator_Pack/Arrow_Forward_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Right%20arrow%20curving%20left/3D/right_arrow_curving_left_3d.png — Fluent artwork composited with original creator label and gradient
 - `Stickers/YouTube_Creator_Pack/Creator_Camera_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Camera/3D/camera_3d.png — Fluent artwork composited with original creator label and gradient
 - `Stickers/YouTube_Creator_Pack/Live_Broadcast_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Microphone/3D/microphone_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Subscribe_Glow.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Play%20button/3D/play_button_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Bell_Alert.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Bell/3D/bell_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Like_Studio.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Arrow_Up.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Up%20arrow/3D/up_arrow_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Follow_Creator_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Camera/3D/camera_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Rec_Neon_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Record%20button/3D/record_button_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Subscribe_Studio_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Play%20button/3D/play_button_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Bell_Studio_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Bell/3D/bell_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Like_Reel_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Share_Studio_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Right%20arrow/3D/right_arrow_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Creator_Follow_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Camera/3D/camera_3d.png — Fluent artwork composited with original creator label and gradient
+- `Stickers/YouTube_Creator_Pack/Rec_Cinema_pro.webp` — Microsoft; Editzon typography — MIT — https://github.com/microsoft/fluentui-emoji/blob/main/assets/Record%20button/3D/record_button_3d.png — Fluent artwork composited with original creator label and gradient
 - `Fonts/Tamil/Anek_Tamil.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/anektamil/AnekTamil%5Bwdth%2Cwght%5D.ttf
 - `Fonts/Tamil/Karla_Tamil_Inclined_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/karlatamilinclined/KarlaTamilInclined-Regular.ttf
 - `Fonts/Tamil/Karla_Tamil_Upright_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/karlatamilupright/KarlaTamilUpright-Regular.ttf
@@ -226,6 +386,46 @@ NASA PIA12348 sample imagery is used only for preset thumbnails. Credit NASA/JPL
 - `Fonts/English/Abhaya_Libre_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/abhayalibre/AbhayaLibre-Regular.ttf
 - `Fonts/English/Aboreto.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/aboreto/Aboreto-Regular.ttf
 - `Fonts/English/Abyssinica_SIL_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/abyssinicasil/AbyssinicaSIL-Regular.ttf
+- `Fonts/English/Acme.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/acme/Acme-Regular.ttf
+- `Fonts/English/Actor_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/actor/Actor-Regular.ttf
+- `Fonts/English/Adamina_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/adamina/Adamina-Regular.ttf
+- `Fonts/English/ADLaM_Display.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/adlamdisplay/ADLaMDisplay-Regular.ttf
+- `Fonts/English/Adobe_Blank_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/adobeblank/AdobeBlank-Regular.ttf
+- `Fonts/English/Advent_Pro_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/adventpro/AdventPro%5Bwdth%2Cwght%5D.ttf
+- `Fonts/English/Afacad.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/afacad/Afacad%5Bwght%5D.ttf
+- `Fonts/English/Afacad_Flux_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/afacadflux/AfacadFlux%5Bslnt%2Cwght%5D.ttf
+- `Fonts/English/Agbalumo_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/agbalumo/Agbalumo-Regular.ttf
+- `Fonts/English/Agdasima.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/agdasima/Agdasima-Regular.ttf
+- `Fonts/English/Agrave_Pro_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/agravepro/AgravePro%5Bwght%5D.ttf
+- `Fonts/English/Aguafina_Script_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/aguafinascript/AguafinaScript-Regular.ttf
+- `Fonts/English/Agu_Display.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/agudisplay/AguDisplay%5BMORF%5D.ttf
+- `Fonts/English/Akatab_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/akatab/Akatab-Regular.ttf
+- `Fonts/English/Akaya_Kanadaka_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/akayakanadaka/AkayaKanadaka-Regular.ttf
+- `Fonts/English/Akaya_Telivigala.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/akayatelivigala/AkayaTelivigala-Regular.ttf
+- `Fonts/English/Akronim_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/akronim/Akronim-Regular.ttf
+- `Fonts/English/Aksara_Bali_Galang_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/aksarabaligalang/AksaraBaliGalang-Regular.ttf
+- `Fonts/English/Akshar.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/akshar/Akshar%5BCTRS%2Cwght%5D.ttf
+- `Fonts/English/Akt_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/akt/Akt%5Bwght%5D.ttf
+- `Fonts/English/Aladin.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/aladin/Aladin-Regular.ttf
+- `Fonts/English/Alan_Sans_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alansans/AlanSans%5Bwght%5D.ttf
+- `Fonts/English/Alata_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alata/Alata-Regular.ttf
+- `Fonts/English/Alatsi.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alatsi/Alatsi-Regular.ttf
+- `Fonts/English/Albert_Sans_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/albertsans/AlbertSans%5Bwght%5D.ttf
+- `Fonts/English/Aldrich_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/aldrich/Aldrich-Regular.ttf
+- `Fonts/English/Alef.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alef/Alef-Regular.ttf
+- `Fonts/English/Alegreya_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alegreya/Alegreya%5Bwght%5D.ttf
+- `Fonts/English/Alegreya_Sans_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alegreyasans/AlegreyaSans-Regular.ttf
+- `Fonts/English/Alegreya_Sans_SC.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alegreyasanssc/AlegreyaSansSC-Regular.ttf
+- `Fonts/English/Alegreya_SC_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alegreyasc/AlegreyaSC-Regular.ttf
+- `Fonts/English/Aleo_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/aleo/Aleo%5Bwght%5D.ttf
+- `Fonts/English/Alexandria.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf
+- `Fonts/English/Alex_Brush_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alexbrush/AlexBrush-Regular.ttf
+- `Fonts/English/Alfa_Slab_One_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alfaslabone/AlfaSlabOne-Regular.ttf
+- `Fonts/English/Alice.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alice/Alice-Regular.ttf
+- `Fonts/English/Alien_Block_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alienblock/AlienBlock-Regular.ttf
+- `Fonts/English/Alike_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alike/Alike-Regular.ttf
+- `Fonts/English/Alike_Angular.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alikeangular/AlikeAngular-Regular.ttf
+- `Fonts/English/Alkalami_pro.ttf` — Google Fonts contributors — OFL-1.1 — https://github.com/google/fonts/blob/main/ofl/alkalami/Alkalami-Regular.ttf
 - `Cloud_Presets/Effects/VHS_Glitch.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
 - `Cloud_Presets/Filters/Teal_Orange_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
 - `Cloud_Presets/Transitions/Flash_Cut_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
@@ -286,6 +486,66 @@ NASA PIA12348 sample imagery is used only for preset thumbnails. Credit NASA/JPL
 - `Cloud_Presets/Transitions/Horizontal_Wipe_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
 - `Cloud_Presets/Motion_Zoom/Orbit_Hint.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
 - `Cloud_Presets/Blur_Pixelate/Reverse_Diagonal_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Signal_Split.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Neon_Night_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Quick_Flash_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Fast_Punch_In.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Wide_Horizontal_Blur_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Analog_Tape_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Pastel_Cream.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Film_Dissolve_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Gentle_Push_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Wide_Vertical_Blur.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Electric_Outline_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Bleach_Cinema_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Punch_Zoom.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Reveal_Pull_Back_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Steep_Oblique_Blur_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Warm_Flare.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Copper_Shadows_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Soft_Slide_Left_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Track_Left.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Shallow_Oblique_Blur_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Silver_Grain.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Arctic_Matte_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Soft_Slide_Right_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Track_Right.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Portrait_Softness_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Soft_Halation_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Sunset_Coral.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Rise_Slide_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Rise_Frame_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Heavy_Diffusion.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Color_Steps_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Emerald_Noir_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Drop_Slide.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Lower_Frame_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Mosaic_Fine_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Midnight_Halo.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Faded_Print_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Bright_Fade_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Beat_Swing.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Mosaic_Heavy_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Flash_Exposure.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Cobalt_Drama_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Dark_Fade_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Bounce_Swing.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Speed_Line_Blur_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Monitor_Lines_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Honey_Portrait.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Spin_Zoom_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Beat_Shake_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Drop_Blur.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Dark_Corners_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Chrome_Mono_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Oblique_Wipe.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Diagonal_Drift_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Slant_Blur_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Effects/Neon_Bloom.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Filters/Warm_Editorial_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Transitions/Reveal_Wipe_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Motion_Zoom/Rotate_Push.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
+- `Cloud_Presets/Blur_Pixelate/Diagonal_Sweep_pro.json` — Editzon — CC0-1.0 — Original Editzon preset parameters; NASA/JPL-Caltech PIA12348 thumbnail
 - `SFX/SoundKit_CC0/Air_Whoosh.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/air-whoosh.ts
 - `SFX/SoundKit_CC0/Airy_Sweep_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/airy-sweep.ts
 - `SFX/SoundKit_CC0/Big_Whoosh_Swipe_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/big-whoosh-swipe.ts
@@ -326,6 +586,46 @@ NASA PIA12348 sample imagery is used only for preset thumbnails. Credit NASA/JPL
 - `SFX/SoundKit_CC0/Distant_Bass_Boom_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/distant-bass-boom.ts
 - `SFX/SoundKit_CC0/Explosive_Impact_Whoosh_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/explosive-impact-whoosh.ts
 - `SFX/SoundKit_CC0/Glitchy_Impact.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/glitchy-impact.ts
+- `SFX/SoundKit_CC0/Glitchy_Digital_Hit.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/glitchy-digital-hit.ts
+- `SFX/SoundKit_CC0/Metallic_Grate_Hit_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/metallic-grate-hit.ts
+- `SFX/SoundKit_CC0/Camera_Flash_Clicks_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/camera-flash-clicks.ts
+- `SFX/SoundKit_CC0/Camera_Shutter_Click.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/camera-shutter-click.ts
+- `SFX/SoundKit_CC0/Camera_Shutter_Flash_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/camera-shutter-flash.ts
+- `SFX/SoundKit_CC0/Camera_Shutter_Snap_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/camera-shutter-snap.ts
+- `SFX/SoundKit_CC0/Dslr_Camera_Shots.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/dslr-camera-shots.ts
+- `SFX/SoundKit_CC0/Olympus_Camera_Shutter_Click_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/olympus-camera-shutter-click.ts
+- `SFX/SoundKit_CC0/Digital_Glitch_Hit_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/digital-glitch-hit.ts
+- `SFX/SoundKit_CC0/Digital_Glitch_Transition.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/digital-glitch-transition.ts
+- `SFX/SoundKit_CC0/Digital_Zap.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/digital-zap.ts
+- `SFX/SoundKit_CC0/Glitch_Transition_Fx_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/glitch-transition-fx.ts
+- `SFX/SoundKit_CC0/Glitchy_Robotic_Whoosh_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/glitchy-robotic-whoosh.ts
+- `SFX/SoundKit_CC0/Mechanical_Glitch_Stutter.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/mechanical-glitch-stutter.ts
+- `SFX/SoundKit_CC0/Radio_Static_Transition_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/radio-static-transition.ts
+- `SFX/SoundKit_CC0/Stuttering_Digital_Glitch_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/stuttering-digital-glitch.ts
+- `SFX/SoundKit_CC0/Vhs_Glitch.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/vhs-glitch.ts
+- `SFX/SoundKit_CC0/Vinyl_Rewind_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/vinyl-rewind.ts
+- `SFX/SoundKit_CC0/Vinyl_Scratch_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/vinyl-scratch.ts
+- `SFX/SoundKit_CC0/Clean_Mouth_Pop.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/clean-mouth-pop.ts
+- `SFX/SoundKit_CC0/Crisp_Mouth_Pop.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/crisp-mouth-pop.ts
+- `SFX/SoundKit_CC0/Cartoon_Pop_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/cartoon-pop.ts
+- `SFX/SoundKit_CC0/Cartoon_Balloon_Pop_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/cartoon-balloon-pop.ts
+- `SFX/SoundKit_CC0/Lip_Pop.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/lip-pop.ts
+- `SFX/SoundKit_CC0/Low_Bubble_Pop_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/low-bubble-pop.ts
+- `SFX/SoundKit_CC0/Pop_Lip_Cork_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/pop-lip-cork.ts
+- `SFX/SoundKit_CC0/Bubble_Pop_Ui_Tap.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/bubble-pop-ui-tap.ts
+- `SFX/SoundKit_CC0/Computer_Keyboard_Click_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/computer-keyboard-click.ts
+- `SFX/SoundKit_CC0/Mechanical_Keyboard_Click_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/mechanical-keyboard-click.ts
+- `SFX/SoundKit_CC0/Mechanical_Keyboard_Keystroke.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/mechanical-keyboard-keystroke.ts
+- `SFX/SoundKit_CC0/Soft_Keyboard_Click.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/soft-keyboard-click.ts
+- `SFX/SoundKit_CC0/Typewriter_Ding_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/typewriter-ding.ts
+- `SFX/SoundKit_CC0/Microwave_Ding_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/microwave-ding.ts
+- `SFX/SoundKit_CC0/Game_Show_Buzzer.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/game-show-buzzer.ts
+- `SFX/SoundKit_CC0/Fail_Party_Horn_Wah_Wah_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/fail-party-horn-wah-wah.ts
+- `SFX/SoundKit_CC0/Bah_Dum_Tss_Sting_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/bah-dum-tss-sting.ts
+- `SFX/SoundKit_CC0/Bright_Bell_Chime.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/bright-bell-chime.ts
+- `SFX/SoundKit_CC0/Glass_Ding_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/glass-ding.ts
+- `SFX/SoundKit_CC0/Phone_Notification_Chime_pro.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/phone-notification-chime.ts
+- `SFX/SoundKit_CC0/Ui_Submit_Click.mp3` — Soundza / SoundKit — CC0-1.0 — https://github.com/soundza/soundkit/blob/main/registry/soundza/sounds/ui-submit-click.ts
 - `SFX/Kenney_Impact_Sounds/Footstep_Carpet_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/footstep_carpet_000.ogg
 - `SFX/Kenney_Impact_Sounds/Footstep_Concrete_Short.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/footstep_concrete_000.ogg
 - `SFX/Kenney_Impact_Sounds/Footstep_Grass_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/footstep_grass_000.ogg
@@ -366,5 +666,45 @@ NASA PIA12348 sample imagery is used only for preset thumbnails. Credit NASA/JPL
 - `SFX/Kenney_Sci_Fi_Sounds/Impact_Metal_Short.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/impactMetal_000.ogg
 - `SFX/Kenney_Sci_Fi_Sounds/Laser_Large_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/laserLarge_000.ogg
 - `SFX/Kenney_Sci_Fi_Sounds/Laser_Retro_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/laserRetro_000.ogg
+- `SFX/Kenney_Sci_Fi_Sounds/Laser_Small_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/laserSmall_000.ogg
+- `SFX/Kenney_Sci_Fi_Sounds/Low_Frequency_Explosion_Short.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/lowFrequency_explosion_000.ogg
+- `SFX/Kenney_Sci_Fi_Sounds/Slime_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/slime_000.ogg
+- `SFX/Kenney_Sci_Fi_Sounds/Space_Engine_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/spaceEngine_000.ogg
+- `SFX/Kenney_Sci_Fi_Sounds/Space_Engine_Large_Short.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/spaceEngineLarge_000.ogg
+- `SFX/Kenney_Sci_Fi_Sounds/Space_Engine_Low_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/spaceEngineLow_000.ogg
+- `SFX/Kenney_Sci_Fi_Sounds/Space_Engine_Small_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/spaceEngineSmall_000.ogg
+- `SFX/Kenney_Sci_Fi_Sounds/Thruster_Fire_Short.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/sci-fi-sounds#Audio/thrusterFire_000.ogg
+- `SFX/Kenney_Digital_Audio/High_Down_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/highDown.ogg
+- `SFX/Kenney_Digital_Audio/High_Up_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/highUp.ogg
+- `SFX/Kenney_Digital_Audio/Laser_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/laser1.ogg
+- `SFX/Kenney_Digital_Audio/Low_Down.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/lowDown.ogg
+- `SFX/Kenney_Digital_Audio/Low_Random_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/lowRandom.ogg
+- `SFX/Kenney_Digital_Audio/Low_Three_Tone_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/lowThreeTone.ogg
+- `SFX/Kenney_Digital_Audio/Pep_Sound_Short.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/pepSound1.ogg
+- `SFX/Kenney_Digital_Audio/Phase_Jump_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/phaseJump1.ogg
+- `SFX/Kenney_Digital_Audio/Phaser_Down_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/phaserDown1.ogg
+- `SFX/Kenney_Digital_Audio/Phaser_Up_Short.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/phaserUp1.ogg
+- `SFX/Kenney_Digital_Audio/Power_Up_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/powerUp1.ogg
+- `SFX/Kenney_Digital_Audio/Space_Trash_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/spaceTrash1.ogg
+- `SFX/Kenney_Digital_Audio/Three_Tone_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/threeTone1.ogg
+- `SFX/Kenney_Digital_Audio/Tone.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/tone1.ogg
+- `SFX/Kenney_Digital_Audio/Two_Tone_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/twoTone1.ogg
+- `SFX/Kenney_Digital_Audio/Zap_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/zap1.ogg
+- `SFX/Kenney_Digital_Audio/Zap_Three_Tone_Down.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/zapThreeToneDown.ogg
+- `SFX/Kenney_Digital_Audio/Zap_Three_Tone_Up_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/zapThreeToneUp.ogg
+- `SFX/Kenney_Digital_Audio/Zap_Two_Tone_Short_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/digital-audio#Audio/zapTwoTone.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Bell_Heavy_Long.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactBell_heavy_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Generic_Light_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactGeneric_light_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Glass_Heavy_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactGlass_heavy_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Glass_Light_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactGlass_light_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Glass_Medium_Long.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactGlass_medium_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Metal_Heavy_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactMetal_heavy_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Metal_Light_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactMetal_light_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Metal_Medium_Long.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactMetal_medium_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Mining_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactMining_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Plank_Medium_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactPlank_medium_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Plate_Heavy_Long.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactPlate_heavy_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Plate_Light_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactPlate_light_001.ogg
+- `SFX/Kenney_Impact_Sounds/Impact_Plate_Medium_Long_pro.mp3` — Kenney — CC0-1.0 — https://kenney.nl/assets/impact-sounds#Audio/impactPlate_medium_001.ogg
 
 See Licenses/Removed_Asset_Paths.md and Licenses/Previous_Audit.md for the replaced inventory.

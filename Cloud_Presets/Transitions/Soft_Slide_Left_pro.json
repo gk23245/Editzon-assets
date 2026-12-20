@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Soft_Slide_Left_pro",
+  "durationMs": 1000,
+  "intensity": 0.541,
+  "parameters": {
+    "transitionId": "left",
+    "amount": 0.541,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "type": "Motion_Zoom",
+  "name": "Track_Right",
+  "durationMs": 1500,
+  "intensity": 0.588,
+  "parameters": {
+    "motionId": "right",
+    "zoom": 1.35,
+    "centerX": 0.578,
+    "centerY": 0.5,
+    "rotationDegrees": 0,
+    "amount": 0.588,
+    "easing": "easeInOut"
+  }
+}

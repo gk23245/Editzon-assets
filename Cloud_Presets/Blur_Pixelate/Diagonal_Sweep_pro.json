@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Diagonal_Sweep_pro",
+  "durationMs": 2000,
+  "intensity": 0.917,
+  "parameters": {
+    "blurMode": "direction",
+    "angleDegrees": 165,
+    "amount": 0.917,
+    "easing": "easeInOut"
+  }
+}

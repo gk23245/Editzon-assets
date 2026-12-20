@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Quick_Flash_pro",
+  "durationMs": 250,
+  "intensity": 0.4,
+  "parameters": {
+    "transitionId": "flash",
+    "amount": 0.4,
+    "easing": "easeInOut"
+  }
+}

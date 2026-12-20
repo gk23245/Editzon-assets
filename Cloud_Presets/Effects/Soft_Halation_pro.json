@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "Soft_Halation_pro",
+  "durationMs": 2000,
+  "intensity": 0.635,
+  "parameters": {
+    "effectId": "bloom",
+    "amount": 0.635,
+    "intensityKeyframes": [
+      {
+        "time": 0,
+        "value": 0
+      },
+      {
+        "time": 0.5,
+        "value": 0.635
+      },
+      {
+        "time": 1,
+        "value": 0
+      }
+    ],
+    "easing": "easeInOut"
+  }
+}

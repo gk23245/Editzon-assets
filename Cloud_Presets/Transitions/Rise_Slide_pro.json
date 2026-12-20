@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Rise_Slide_pro",
+  "durationMs": 2000,
+  "intensity": 0.635,
+  "parameters": {
+    "transitionId": "up",
+    "amount": 0.635,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "Flash_Exposure",
+  "durationMs": 750,
+  "intensity": 0.776,
+  "parameters": {
+    "effectId": "exposure",
+    "amount": 0.776,
+    "intensityKeyframes": [
+      {
+        "time": 0,
+        "value": 0
+      },
+      {
+        "time": 0.5,
+        "value": 0.776
+      },
+      {
+        "time": 1,
+        "value": 0
+      }
+    ],
+    "easing": "easeInOut"
+  }
+}

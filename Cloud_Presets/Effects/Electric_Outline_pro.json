@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "Electric_Outline_pro",
+  "durationMs": 750,
+  "intensity": 0.494,
+  "parameters": {
+    "effectId": "edge",
+    "amount": 0.494,
+    "intensityKeyframes": [
+      {
+        "time": 0,
+        "value": 0
+      },
+      {
+        "time": 0.5,
+        "value": 0.494
+      },
+      {
+        "time": 1,
+        "value": 0
+      }
+    ],
+    "easing": "easeInOut"
+  }
+}

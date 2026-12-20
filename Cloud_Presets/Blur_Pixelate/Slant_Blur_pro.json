@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Slant_Blur_pro",
+  "durationMs": 1500,
+  "intensity": 0.87,
+  "parameters": {
+    "blurMode": "direction",
+    "angleDegrees": 105,
+    "amount": 0.87,
+    "easing": "easeInOut"
+  }
+}

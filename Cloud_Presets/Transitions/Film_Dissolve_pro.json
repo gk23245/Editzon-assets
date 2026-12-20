@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Film_Dissolve_pro",
+  "durationMs": 500,
+  "intensity": 0.447,
+  "parameters": {
+    "transitionId": "dissolve",
+    "amount": 0.447,
+    "easing": "easeInOut"
+  }
+}

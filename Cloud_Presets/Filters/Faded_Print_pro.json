@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Faded_Print_pro",
+  "durationMs": 500,
+  "intensity": 0.729,
+  "parameters": {
+    "rgbGain": [
+      1.06,
+      1.02,
+      0.94
+    ],
+    "contrast": 0.78,
+    "saturation": 0.66,
+    "effectId": "Faded_Print",
+    "easing": "easeInOut"
+  }
+}

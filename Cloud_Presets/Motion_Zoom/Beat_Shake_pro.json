@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "type": "Motion_Zoom",
+  "name": "Beat_Shake_pro",
+  "durationMs": 1000,
+  "intensity": 0.823,
+  "parameters": {
+    "motionId": "shake",
+    "zoom": 1.23,
+    "centerX": 0.5,
+    "centerY": 0.5,
+    "rotationDegrees": 10.85,
+    "amount": 0.823,
+    "easing": "easeInOut"
+  }
+}

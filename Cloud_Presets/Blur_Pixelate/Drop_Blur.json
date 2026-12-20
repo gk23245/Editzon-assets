@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Drop_Blur",
+  "durationMs": 1000,
+  "intensity": 0.823,
+  "parameters": {
+    "blurMode": "direction",
+    "angleDegrees": 75,
+    "amount": 0.823,
+    "easing": "easeInOut"
+  }
+}

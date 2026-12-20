@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Bleach_Cinema_pro",
+  "durationMs": 750,
+  "intensity": 0.494,
+  "parameters": {
+    "rgbGain": [
+      0.97,
+      1.01,
+      1.05
+    ],
+    "contrast": 1.35,
+    "saturation": 0.48,
+    "effectId": "Bleach_Cinema",
+    "easing": "easeInOut"
+  }
+}

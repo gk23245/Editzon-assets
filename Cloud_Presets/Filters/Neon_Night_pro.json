@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Neon_Night_pro",
+  "durationMs": 250,
+  "intensity": 0.4,
+  "parameters": {
+    "rgbGain": [
+      1.08,
+      0.85,
+      1.23
+    ],
+    "contrast": 1.28,
+    "saturation": 1.42,
+    "effectId": "Neon_Night",
+    "easing": "easeInOut"
+  }
+}

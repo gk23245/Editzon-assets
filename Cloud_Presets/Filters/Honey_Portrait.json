@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Honey_Portrait",
+  "durationMs": 1000,
+  "intensity": 0.823,
+  "parameters": {
+    "rgbGain": [
+      1.14,
+      1.05,
+      0.91
+    ],
+    "contrast": 0.96,
+    "saturation": 1.03,
+    "effectId": "Honey_Portrait",
+    "easing": "easeInOut"
+  }
+}

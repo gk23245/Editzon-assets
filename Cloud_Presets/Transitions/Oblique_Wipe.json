@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Oblique_Wipe",
+  "durationMs": 1500,
+  "intensity": 0.87,
+  "parameters": {
+    "transitionId": "diagonal",
+    "amount": 0.87,
+    "easing": "easeInOut"
+  }
+}

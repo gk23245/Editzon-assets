@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Spin_Zoom_pro",
+  "durationMs": 1000,
+  "intensity": 0.823,
+  "parameters": {
+    "transitionId": "spin",
+    "amount": 0.823,
+    "easing": "easeInOut"
+  }
+}

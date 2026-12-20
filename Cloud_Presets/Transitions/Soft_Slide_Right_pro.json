@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Soft_Slide_Right_pro",
+  "durationMs": 1500,
+  "intensity": 0.588,
+  "parameters": {
+    "transitionId": "right",
+    "amount": 0.588,
+    "easing": "easeInOut"
+  }
+}

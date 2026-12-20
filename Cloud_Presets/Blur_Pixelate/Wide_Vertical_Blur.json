@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "type": "Blur_Pixelate",
+  "name": "Wide_Vertical_Blur",
+  "durationMs": 500,
+  "intensity": 0.447,
+  "parameters": {
+    "blurMode": "direction",
+    "angleDegrees": 90,
+    "amount": 0.447,
+    "easing": "easeInOut"
+  }
+}

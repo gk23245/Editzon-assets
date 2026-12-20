@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "type": "Motion_Zoom",
+  "name": "Bounce_Swing",
+  "durationMs": 750,
+  "intensity": 0.776,
+  "parameters": {
+    "motionId": "swing",
+    "zoom": 1.23,
+    "centerX": 0.5,
+    "centerY": 0.5,
+    "rotationDegrees": 9.79,
+    "amount": 0.776,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Bright_Fade_pro",
+  "durationMs": 500,
+  "intensity": 0.729,
+  "parameters": {
+    "transitionId": "white",
+    "amount": 0.729,
+    "easing": "easeInOut"
+  }
+}

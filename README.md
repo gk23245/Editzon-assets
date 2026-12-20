@@ -1,14 +1,14 @@
 # Editzon Asset Store
 
-360 assets · 126 FREE · 234 PRO
+700 assets · 245 FREE · 455 PRO
 
 ## Categories
 
-- Background_Music: 40
-- Cloud_Presets: 60
-- Fonts: 60
-- SFX: 80
-- Stickers: 120
+- Background_Music: 80
+- Cloud_Presets: 120
+- Fonts: 100
+- SFX: 160
+- Stickers: 240
 
 ## Catalog
 

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Warm_Editorial_pro",
+  "durationMs": 2000,
+  "intensity": 0.917,
+  "parameters": {
+    "rgbGain": [
+      1.09,
+      1.02,
+      0.92
+    ],
+    "contrast": 1.12,
+    "saturation": 0.97,
+    "effectId": "Warm_Editorial",
+    "easing": "easeInOut"
+  }
+}
