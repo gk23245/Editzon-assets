@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Cross_Dissolve_Smooth",
+  "durationMs": 750,
+  "intensity": 0.62,
+  "parameters": {
+    "transitionId": "dissolve",
+    "amount": 0.62,
+    "easing": "easeInOut"
+  }
+}

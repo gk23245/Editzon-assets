@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Ocean_Depth_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      0.8360000000000001,
+      1.0246,
+      1.1476
+    ],
+    "contrast": 1.1804,
+    "saturation": 1.0984,
+    "effectId": "Ocean_Depth",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

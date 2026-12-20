@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "HDR_Crisp_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.0164,
+      1.0164,
+      1.0164
+    ],
+    "contrast": 1.246,
+    "saturation": 1.164,
+    "effectId": "HDR_Crisp",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

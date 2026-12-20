@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Cyber_Neon_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.0656,
+      0.877,
+      1.1885999999999999
+    ],
+    "contrast": 1.2296,
+    "saturation": 1.3443999999999998,
+    "effectId": "Cyber_Neon",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

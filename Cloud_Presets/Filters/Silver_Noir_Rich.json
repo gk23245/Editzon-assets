@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Silver_Noir_Rich",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "contrast": 1.3115999999999999,
+    "saturation": 0.18000000000000005,
+    "effectId": "Silver_Noir",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

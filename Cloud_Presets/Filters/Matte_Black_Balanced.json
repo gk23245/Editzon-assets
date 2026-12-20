@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Matte_Black_Balanced",
+  "durationMs": 1000,
+  "intensity": 0.6,
+  "parameters": {
+    "rgbGain": [
+      0.964,
+      0.976,
+      1.012
+    ],
+    "contrast": 1.162,
+    "saturation": 0.808,
+    "effectId": "Matte_Black",
+    "amount": 0.6,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Slide_Right_Quick",
+  "durationMs": 250,
+  "intensity": 0.28,
+  "parameters": {
+    "transitionId": "right",
+    "amount": 0.28,
+    "easing": "easeInOut"
+  }
+}

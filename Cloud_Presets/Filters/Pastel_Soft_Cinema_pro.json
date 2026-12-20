@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Pastel_Soft_Cinema_pro",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1.11,
+      1.05,
+      0.98
+    ],
+    "contrast": 0.82,
+    "saturation": 0.7,
+    "effectId": "Pastel_Soft",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

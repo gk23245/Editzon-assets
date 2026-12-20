@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Ocean_Depth_Cinema",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      0.8,
+      1.03,
+      1.18
+    ],
+    "contrast": 1.22,
+    "saturation": 1.12,
+    "effectId": "Ocean_Depth",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

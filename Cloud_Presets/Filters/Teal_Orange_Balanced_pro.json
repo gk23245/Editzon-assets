@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Teal_Orange_Balanced_pro",
+  "durationMs": 1000,
+  "intensity": 0.6,
+  "parameters": {
+    "rgbGain": [
+      1.06,
+      1.018,
+      0.922
+    ],
+    "contrast": 1.1199999999999999,
+    "saturation": 1.0899999999999999,
+    "effectId": "Teal_Orange",
+    "amount": 0.6,
+    "easing": "easeInOut"
+  }
+}

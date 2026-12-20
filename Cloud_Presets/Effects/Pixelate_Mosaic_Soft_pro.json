@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "Pixelate_Mosaic_Soft_pro",
+  "durationMs": 500,
+  "intensity": 0.3,
+  "parameters": {
+    "effectId": "pixel",
+    "amount": 0.3,
+    "easing": "easeInOut",
+    "intensityKeyframes": [
+      {
+        "time": 0,
+        "value": 0
+      },
+      {
+        "time": 0.5,
+        "value": 0.3
+      },
+      {
+        "time": 1,
+        "value": 0
+      }
+    ],
+    "blurMode": "pixel",
+    "angleDegrees": 0
+  }
+}

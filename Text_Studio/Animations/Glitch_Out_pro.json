@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Glitch_Out_pro",
+  "animationId": "glitch",
+  "phase": "out",
+  "durationMs": 700,
+  "easing": "easeInOut"
+}

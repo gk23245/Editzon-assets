@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "HDR_Crisp_Cinema_pro",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1.02,
+      1.02,
+      1.02
+    ],
+    "contrast": 1.3,
+    "saturation": 1.2,
+    "effectId": "HDR_Crisp",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

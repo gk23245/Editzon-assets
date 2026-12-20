@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Festive_Wedding_Story_pro",
+  "aspectRatio": "9:16",
+  "durationMs": 16000,
+  "filter": "Cinema_Mono",
+  "effect": "edge",
+  "transition": "down",
+  "textAnimation": "wave",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Cinema_Mono_Light_pro",
+  "effectPresetId": "Cloud_Presets_Effects_Edge_Ink_Soft_pro",
+  "transitionPresetId": "Cloud_Presets_Transitions_Slide_Down_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Wave_In_pro"
+}

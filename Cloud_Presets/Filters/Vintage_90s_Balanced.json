@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Vintage_90s_Balanced",
+  "durationMs": 1000,
+  "intensity": 0.6,
+  "parameters": {
+    "rgbGain": [
+      1.06,
+      1.006,
+      0.91
+    ],
+    "contrast": 0.9460000000000001,
+    "saturation": 0.91,
+    "effectId": "Vintage_90s",
+    "amount": 0.6,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Golden_Hour_Balanced",
+  "durationMs": 1000,
+  "intensity": 0.6,
+  "parameters": {
+    "rgbGain": [
+      1.1199999999999999,
+      1.036,
+      0.868
+    ],
+    "contrast": 1.024,
+    "saturation": 1.0899999999999999,
+    "effectId": "Golden_Hour",
+    "amount": 0.6,
+    "easing": "easeInOut"
+  }
+}

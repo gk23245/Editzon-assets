@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Photo_Slideshow_Recap",
+  "aspectRatio": "9:16",
+  "durationMs": 20000,
+  "filter": "Vintage_90s",
+  "effect": "glow",
+  "transition": "dissolve",
+  "textAnimation": "neon_pulse",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Vintage_90s_Light",
+  "effectPresetId": "Cloud_Presets_Effects_Soft_Glow_Soft",
+  "transitionPresetId": "Cloud_Presets_Transitions_Cross_Dissolve_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Neon_Pulse_In_pro"
+}

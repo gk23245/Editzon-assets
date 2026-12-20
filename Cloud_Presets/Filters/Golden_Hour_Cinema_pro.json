@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Golden_Hour_Cinema_pro",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1.2,
+      1.06,
+      0.78
+    ],
+    "contrast": 1.04,
+    "saturation": 1.15,
+    "effectId": "Golden_Hour",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

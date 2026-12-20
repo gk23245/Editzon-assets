@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Bounce_Loop_pro",
+  "animationId": "bounce",
+  "phase": "loop",
+  "durationMs": 800,
+  "easing": "easeInOut"
+}

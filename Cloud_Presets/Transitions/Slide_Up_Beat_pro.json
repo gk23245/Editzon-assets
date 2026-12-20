@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Slide_Up_Beat_pro",
+  "durationMs": 500,
+  "intensity": 0.42,
+  "parameters": {
+    "transitionId": "up",
+    "amount": 0.42,
+    "easing": "easeInOut"
+  }
+}

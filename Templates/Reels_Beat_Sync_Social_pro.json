@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Reels_Beat_Sync_Social_pro",
+  "aspectRatio": "9:16",
+  "durationMs": 14000,
+  "filter": "Tamil_Vlog_Warm",
+  "effect": "neon",
+  "transition": "dissolve",
+  "textAnimation": "typewriter",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": true
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Tamil_Vlog_Warm_Light_pro",
+  "effectPresetId": "Cloud_Presets_Effects_Neon_Glow_Soft_pro",
+  "transitionPresetId": "Cloud_Presets_Transitions_Cross_Dissolve_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Typewriter_In_pro"
+}

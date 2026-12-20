@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "Gaussian_Diffusion_Classic_pro",
+  "durationMs": 1000,
+  "intensity": 0.57,
+  "parameters": {
+    "effectId": "gaussian",
+    "amount": 0.57,
+    "easing": "easeInOut",
+    "intensityKeyframes": [
+      {
+        "time": 0,
+        "value": 0
+      },
+      {
+        "time": 0.5,
+        "value": 0.57
+      },
+      {
+        "time": 1,
+        "value": 0
+      }
+    ],
+    "blurMode": "gaussian",
+    "angleDegrees": 0
+  }
+}

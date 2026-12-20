@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Teal_Orange_Cinema",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1.1,
+      1.03,
+      0.87
+    ],
+    "contrast": 1.2,
+    "saturation": 1.15,
+    "effectId": "Teal_Orange",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

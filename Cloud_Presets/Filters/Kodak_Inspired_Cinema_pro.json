@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Kodak_Inspired_Cinema_pro",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1.08,
+      1.02,
+      0.9
+    ],
+    "contrast": 1.12,
+    "saturation": 1.04,
+    "effectId": "Kodak_Inspired",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Glitch_Loop",
+  "animationId": "glitch",
+  "phase": "loop",
+  "durationMs": 800,
+  "easing": "easeInOut"
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Cinematic_Trailer_Intro",
+  "aspectRatio": "9:16",
+  "durationMs": 12000,
+  "filter": "Golden_Hour",
+  "effect": "vignette",
+  "transition": "left",
+  "textAnimation": "neon_pulse",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Golden_Hour_Light",
+  "effectPresetId": "Cloud_Presets_Effects_Cinema_Vignette_Soft_pro",
+  "transitionPresetId": "Cloud_Presets_Transitions_Slide_Left_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Neon_Pulse_In_pro"
+}

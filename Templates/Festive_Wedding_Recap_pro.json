@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Festive_Wedding_Recap_pro",
+  "aspectRatio": "9:16",
+  "durationMs": 20000,
+  "filter": "Rose_Film",
+  "effect": "bloom",
+  "transition": "black",
+  "textAnimation": "bounce",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Rose_Film_Light_pro",
+  "effectPresetId": "Cloud_Presets_Effects_Dream_Bloom_Soft_pro",
+  "transitionPresetId": "Cloud_Presets_Transitions_Fade_Black_Quick_pro",
+  "textAnimationPresetId": "Text_Studio_Animations_Bounce_In_pro"
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Typewriter_Loop",
+  "animationId": "typewriter",
+  "phase": "loop",
+  "durationMs": 800,
+  "easing": "easeInOut"
+}

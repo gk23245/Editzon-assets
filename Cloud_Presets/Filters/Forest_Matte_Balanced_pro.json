@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Forest_Matte_Balanced_pro",
+  "durationMs": 1000,
+  "intensity": 0.6,
+  "parameters": {
+    "rgbGain": [
+      0.9520000000000001,
+      1.054,
+      0.9580000000000001
+    ],
+    "contrast": 0.9400000000000001,
+    "saturation": 0.928,
+    "effectId": "Forest_Matte",
+    "amount": 0.6,
+    "easing": "easeInOut"
+  }
+}

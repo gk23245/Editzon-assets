@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Kodak_Inspired_Light_pro",
+  "durationMs": 1000,
+  "intensity": 0.35,
+  "parameters": {
+    "rgbGain": [
+      1.028,
+      1.007,
+      0.965
+    ],
+    "contrast": 1.042,
+    "saturation": 1.014,
+    "effectId": "Kodak_Inspired",
+    "amount": 0.35,
+    "easing": "easeInOut"
+  }
+}

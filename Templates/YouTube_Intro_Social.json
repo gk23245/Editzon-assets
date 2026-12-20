@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "YouTube_Intro_Social",
+  "aspectRatio": "9:16",
+  "durationMs": 14000,
+  "filter": "Vintage_90s",
+  "effect": "chromatic",
+  "transition": "zoom",
+  "textAnimation": "glitch",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Vintage_90s_Light",
+  "effectPresetId": "Cloud_Presets_Effects_Chromatic_Split_Soft_pro",
+  "transitionPresetId": "Cloud_Presets_Transitions_Zoom_Through_Quick_pro",
+  "textAnimationPresetId": "Text_Studio_Animations_Glitch_In"
+}

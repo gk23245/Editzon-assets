@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Cinematic_Trailer_Social_pro",
+  "aspectRatio": "9:16",
+  "durationMs": 14000,
+  "filter": "Matte_Black",
+  "effect": "grain",
+  "transition": "right",
+  "textAnimation": "zoom_pop",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Matte_Black_Light_pro",
+  "effectPresetId": "Cloud_Presets_Effects_Retro_Grain_Soft",
+  "transitionPresetId": "Cloud_Presets_Transitions_Slide_Right_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Zoom_Pop_In_pro"
+}

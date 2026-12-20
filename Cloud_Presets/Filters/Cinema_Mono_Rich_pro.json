@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Cinema_Mono_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "contrast": 1.2296,
+    "saturation": 0.18000000000000005,
+    "effectId": "Cinema_Mono",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

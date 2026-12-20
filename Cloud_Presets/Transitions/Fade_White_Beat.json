@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Fade_White_Beat",
+  "durationMs": 500,
+  "intensity": 0.42,
+  "parameters": {
+    "transitionId": "white",
+    "amount": 0.42,
+    "easing": "easeInOut"
+  }
+}

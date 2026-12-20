@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Pastel_Soft_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.0902,
+      1.041,
+      0.9836
+    ],
+    "contrast": 0.8523999999999999,
+    "saturation": 0.754,
+    "effectId": "Pastel_Soft",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

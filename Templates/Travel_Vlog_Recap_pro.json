@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Travel_Vlog_Recap_pro",
+  "aspectRatio": "9:16",
+  "durationMs": 20000,
+  "filter": "Pastel_Soft",
+  "effect": "edge",
+  "transition": "down",
+  "textAnimation": "wave",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Pastel_Soft_Light",
+  "effectPresetId": "Cloud_Presets_Effects_Edge_Ink_Soft_pro",
+  "transitionPresetId": "Cloud_Presets_Transitions_Slide_Down_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Wave_In_pro"
+}

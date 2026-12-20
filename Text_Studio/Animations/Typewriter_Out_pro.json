@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Typewriter_Out_pro",
+  "animationId": "typewriter",
+  "phase": "out",
+  "durationMs": 700,
+  "easing": "easeInOut"
+}

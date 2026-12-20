@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Cinema_Mono_Cinema_pro",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1,
+      1,
+      1
+    ],
+    "contrast": 1.28,
+    "saturation": 0,
+    "effectId": "Cinema_Mono",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

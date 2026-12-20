@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Teal_Orange_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.082,
+      1.0246,
+      0.8934
+    ],
+    "contrast": 1.164,
+    "saturation": 1.123,
+    "effectId": "Teal_Orange",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

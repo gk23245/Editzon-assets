@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Forest_Matte_Cinema_pro",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      0.92,
+      1.09,
+      0.93
+    ],
+    "contrast": 0.9,
+    "saturation": 0.88,
+    "effectId": "Forest_Matte",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

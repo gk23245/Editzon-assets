@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Slide_Up_Quick",
+  "durationMs": 250,
+  "intensity": 0.28,
+  "parameters": {
+    "transitionId": "up",
+    "amount": 0.28,
+    "easing": "easeInOut"
+  }
+}

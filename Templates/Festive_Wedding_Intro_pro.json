@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Festive_Wedding_Intro_pro",
+  "aspectRatio": "9:16",
+  "durationMs": 12000,
+  "filter": "Pastel_Soft",
+  "effect": "grain",
+  "transition": "right",
+  "textAnimation": "zoom_pop",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Pastel_Soft_Light",
+  "effectPresetId": "Cloud_Presets_Effects_Retro_Grain_Soft",
+  "transitionPresetId": "Cloud_Presets_Transitions_Slide_Right_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Zoom_Pop_In_pro"
+}

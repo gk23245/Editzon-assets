@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Rose_Film_Cinema",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1.14,
+      0.93,
+      1.04
+    ],
+    "contrast": 1.0,
+    "saturation": 1.03,
+    "effectId": "Rose_Film",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

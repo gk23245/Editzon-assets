@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Slide_Reveal_In",
+  "animationId": "slide_reveal",
+  "phase": "in",
+  "durationMs": 600,
+  "easing": "easeInOut"
+}

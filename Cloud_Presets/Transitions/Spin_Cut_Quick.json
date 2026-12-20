@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Spin_Cut_Quick",
+  "durationMs": 250,
+  "intensity": 0.28,
+  "parameters": {
+    "transitionId": "spin",
+    "amount": 0.28,
+    "easing": "easeInOut"
+  }
+}

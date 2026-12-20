@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Vintage_90s_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.082,
+      1.0082,
+      0.877
+    ],
+    "contrast": 0.9262,
+    "saturation": 0.877,
+    "effectId": "Vintage_90s",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

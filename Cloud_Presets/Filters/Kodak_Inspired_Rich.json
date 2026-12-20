@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Kodak_Inspired_Rich",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.0656,
+      1.0164,
+      0.918
+    ],
+    "contrast": 1.0984,
+    "saturation": 1.0328,
+    "effectId": "Kodak_Inspired",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

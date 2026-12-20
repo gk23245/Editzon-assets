@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Fade_Black_Slow_pro",
+  "durationMs": 1000,
+  "intensity": 0.78,
+  "parameters": {
+    "transitionId": "black",
+    "amount": 0.78,
+    "easing": "easeInOut"
+  }
+}

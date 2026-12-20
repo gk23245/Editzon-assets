@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Rose_Film_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      1.1148,
+      0.9426,
+      1.0328
+    ],
+    "contrast": 1.0,
+    "saturation": 1.0246,
+    "effectId": "Rose_Film",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

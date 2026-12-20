@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Pastel_Soft_Balanced_pro",
+  "durationMs": 1000,
+  "intensity": 0.6,
+  "parameters": {
+    "rgbGain": [
+      1.066,
+      1.03,
+      0.988
+    ],
+    "contrast": 0.892,
+    "saturation": 0.82,
+    "effectId": "Pastel_Soft",
+    "amount": 0.6,
+    "easing": "easeInOut"
+  }
+}

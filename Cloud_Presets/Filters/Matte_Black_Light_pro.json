@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Matte_Black_Light_pro",
+  "durationMs": 1000,
+  "intensity": 0.35,
+  "parameters": {
+    "rgbGain": [
+      0.979,
+      0.986,
+      1.007
+    ],
+    "contrast": 1.0945,
+    "saturation": 0.888,
+    "effectId": "Matte_Black",
+    "amount": 0.35,
+    "easing": "easeInOut"
+  }
+}

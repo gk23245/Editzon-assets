@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Moody_Dark_Light",
+  "durationMs": 1000,
+  "intensity": 0.35,
+  "parameters": {
+    "rgbGain": [
+      0.958,
+      0.9755,
+      1.0175
+    ],
+    "contrast": 1.077,
+    "saturation": 0.9369999999999999,
+    "effectId": "Moody_Dark",
+    "amount": 0.35,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Spin_Cut_Beat_pro",
+  "durationMs": 500,
+  "intensity": 0.42,
+  "parameters": {
+    "transitionId": "spin",
+    "amount": 0.42,
+    "easing": "easeInOut"
+  }
+}

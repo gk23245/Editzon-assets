@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "type": "Effects",
+  "name": "Cinema_Bars_Bold",
+  "durationMs": 1500,
+  "intensity": 0.86,
+  "parameters": {
+    "effectId": "cinema_bars",
+    "amount": 0.86,
+    "easing": "easeInOut",
+    "intensityKeyframes": [
+      {
+        "time": 0,
+        "value": 0
+      },
+      {
+        "time": 0.5,
+        "value": 0.86
+      },
+      {
+        "time": 1,
+        "value": 0
+      }
+    ]
+  }
+}

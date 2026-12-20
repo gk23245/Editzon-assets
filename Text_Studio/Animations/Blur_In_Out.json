@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Blur_In_Out",
+  "animationId": "blur_in",
+  "phase": "out",
+  "durationMs": 700,
+  "easing": "easeInOut"
+}

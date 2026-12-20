@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Cyber_Neon_Cinema",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1.08,
+      0.85,
+      1.23
+    ],
+    "contrast": 1.28,
+    "saturation": 1.42,
+    "effectId": "Cyber_Neon",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

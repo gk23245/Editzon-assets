@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Rose_Film_Balanced",
+  "durationMs": 1000,
+  "intensity": 0.6,
+  "parameters": {
+    "rgbGain": [
+      1.0839999999999999,
+      0.9580000000000001,
+      1.024
+    ],
+    "contrast": 1.0,
+    "saturation": 1.018,
+    "effectId": "Rose_Film",
+    "amount": 0.6,
+    "easing": "easeInOut"
+  }
+}

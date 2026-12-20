@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Cyber_Neon_Balanced",
+  "durationMs": 1000,
+  "intensity": 0.6,
+  "parameters": {
+    "rgbGain": [
+      1.048,
+      0.91,
+      1.138
+    ],
+    "contrast": 1.168,
+    "saturation": 1.252,
+    "effectId": "Cyber_Neon",
+    "amount": 0.6,
+    "easing": "easeInOut"
+  }
+}

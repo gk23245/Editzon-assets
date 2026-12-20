@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Bounce_Out",
+  "animationId": "bounce",
+  "phase": "out",
+  "durationMs": 700,
+  "easing": "easeInOut"
+}

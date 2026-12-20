@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Forest_Matte_Rich_pro",
+  "durationMs": 1000,
+  "intensity": 0.82,
+  "parameters": {
+    "rgbGain": [
+      0.9344,
+      1.0738,
+      0.9426
+    ],
+    "contrast": 0.918,
+    "saturation": 0.9016,
+    "effectId": "Forest_Matte",
+    "amount": 0.82,
+    "easing": "easeInOut"
+  }
+}

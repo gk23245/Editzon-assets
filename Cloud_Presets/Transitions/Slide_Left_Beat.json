@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Slide_Left_Beat",
+  "durationMs": 500,
+  "intensity": 0.42,
+  "parameters": {
+    "transitionId": "left",
+    "amount": 0.42,
+    "easing": "easeInOut"
+  }
+}

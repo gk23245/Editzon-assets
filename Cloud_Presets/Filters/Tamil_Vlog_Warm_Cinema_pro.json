@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Tamil_Vlog_Warm_Cinema_pro",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1.15,
+      1.04,
+      0.88
+    ],
+    "contrast": 1.05,
+    "saturation": 1.1,
+    "effectId": "Tamil_Vlog_Warm",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

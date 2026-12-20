@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Wave_In_pro",
+  "animationId": "wave",
+  "phase": "in",
+  "durationMs": 600,
+  "easing": "easeInOut"
+}

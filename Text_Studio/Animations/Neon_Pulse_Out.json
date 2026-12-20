@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "type": "TextAnimation",
+  "name": "Neon_Pulse_Out",
+  "animationId": "neon_pulse",
+  "phase": "out",
+  "durationMs": 700,
+  "easing": "easeInOut"
+}

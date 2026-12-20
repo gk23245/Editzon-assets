@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "Silver_Noir_Cinema",
+  "durationMs": 1000,
+  "intensity": 1,
+  "parameters": {
+    "rgbGain": [
+      1,
+      1,
+      1
+    ],
+    "contrast": 1.38,
+    "saturation": 0,
+    "effectId": "Silver_Noir",
+    "amount": 1,
+    "easing": "easeInOut"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Fade_White_Quick_pro",
+  "durationMs": 250,
+  "intensity": 0.28,
+  "parameters": {
+    "transitionId": "white",
+    "amount": 0.28,
+    "easing": "easeInOut"
+  }
+}

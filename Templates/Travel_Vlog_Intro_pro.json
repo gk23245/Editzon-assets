@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Travel_Vlog_Intro_pro",
+  "aspectRatio": "9:16",
+  "durationMs": 12000,
+  "filter": "Kodak_Inspired",
+  "effect": "chromatic",
+  "transition": "zoom",
+  "textAnimation": "glitch",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Kodak_Inspired_Light_pro",
+  "effectPresetId": "Cloud_Presets_Effects_Chromatic_Split_Soft_pro",
+  "transitionPresetId": "Cloud_Presets_Transitions_Zoom_Through_Quick_pro",
+  "textAnimationPresetId": "Text_Studio_Animations_Glitch_In"
+}

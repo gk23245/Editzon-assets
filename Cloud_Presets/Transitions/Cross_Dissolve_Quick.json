@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Transitions",
+  "name": "Cross_Dissolve_Quick",
+  "durationMs": 250,
+  "intensity": 0.28,
+  "parameters": {
+    "transitionId": "dissolve",
+    "amount": 0.28,
+    "easing": "easeInOut"
+  }
+}

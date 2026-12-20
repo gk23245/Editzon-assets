@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "Template",
+  "name": "Travel_Vlog_Highlight_pro",
+  "aspectRatio": "9:16",
+  "durationMs": 18000,
+  "filter": "Matte_Black",
+  "effect": "leak",
+  "transition": "up",
+  "textAnimation": "slide_reveal",
+  "cutPatternMs": [
+    0,
+    1500,
+    3000,
+    5000,
+    7500,
+    10000
+  ],
+  "audio": {
+    "fadeInMs": 500,
+    "fadeOutMs": 900,
+    "beatSync": false
+  },
+  "filterPresetId": "Cloud_Presets_Filters_Matte_Black_Light_pro",
+  "effectPresetId": "Cloud_Presets_Effects_Amber_Light_Leak_Soft_pro",
+  "transitionPresetId": "Cloud_Presets_Transitions_Slide_Up_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Slide_Reveal_In"
+}
