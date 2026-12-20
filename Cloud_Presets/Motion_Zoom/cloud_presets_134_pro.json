@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Motion_Zoom",
+  "name": "cloud_presets_134_pro",
+  "durationMs": 1000,
+  "intensity": 0.43,
+  "parameters": {
+    "angleDegrees": 45,
+    "amount": 0.64,
+    "easing": "easeIn"
+  }
+}

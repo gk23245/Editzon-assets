@@ -1,6 +1,6 @@
 # Editzon Asset Store
 
-400 assets · 140 FREE · 260 PRO.
+1000 assets · 350 FREE · 650 PRO.
 
 The PRO suffix controls store presentation only. All assets retain the licenses listed in the catalog.
 
@@ -10,11 +10,11 @@ Use `editzon_catalog.json` or `store_manifest.json`. Paths are relative to the r
 
 ## Categories
 
-- fonts: 60
-- sfx: 100
-- background_music: 40
-- stickers: 140
-- cloud_presets: 60
+- fonts: 120
+- sfx: 250
+- background_music: 120
+- stickers: 350
+- cloud_presets: 160
 
 ## Licensing
 

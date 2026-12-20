@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "Filters",
+  "name": "cloud_presets_072",
+  "durationMs": 750,
+  "intensity": 0.56,
+  "parameters": {
+    "angleDegrees": 0,
+    "amount": 0.29,
+    "easing": "linear"
+  }
+}
