@@ -21,8 +21,8 @@
     "fadeOutMs": 900,
     "beatSync": false
   },
-  "filterPresetId": "Cloud_Presets_Filters_Rose_Film_Light_pro",
-  "effectPresetId": "Cloud_Presets_Effects_Edge_Ink_Soft_pro",
+  "filterPresetId": "Cloud_Presets_Filters_Rose_Film_Balanced",
+  "effectPresetId": "Cloud_Presets_Effects_Edge_Ink_Bold",
   "transitionPresetId": "Cloud_Presets_Transitions_Slide_Down_Quick",
-  "textAnimationPresetId": "Text_Studio_Animations_Wave_In_pro"
+  "textAnimationPresetId": "Text_Studio_Animations_Slide_Reveal_In"
 }

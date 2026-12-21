@@ -21,8 +21,8 @@
     "fadeOutMs": 900,
     "beatSync": true
   },
-  "filterPresetId": "Cloud_Presets_Filters_Kodak_Inspired_Light_pro",
+  "filterPresetId": "Cloud_Presets_Filters_Kodak_Inspired_Balanced",
   "effectPresetId": "Cloud_Presets_Effects_Retro_Grain_Soft",
   "transitionPresetId": "Cloud_Presets_Transitions_Slide_Right_Quick",
-  "textAnimationPresetId": "Text_Studio_Animations_Zoom_Pop_In_pro"
+  "textAnimationPresetId": "Text_Studio_Animations_Zoom_Pop_Out"
 }

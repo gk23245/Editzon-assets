@@ -21,8 +21,8 @@
     "fadeOutMs": 900,
     "beatSync": false
   },
-  "filterPresetId": "Cloud_Presets_Filters_Tamil_Vlog_Warm_Light_pro",
-  "effectPresetId": "Cloud_Presets_Effects_Pulse_Exposure_Soft_pro",
+  "filterPresetId": "Cloud_Presets_Filters_Tamil_Vlog_Warm_Rich",
+  "effectPresetId": "Cloud_Presets_Effects_Pulse_Exposure_Bold",
   "transitionPresetId": "Cloud_Presets_Transitions_Spin_Cut_Quick",
-  "textAnimationPresetId": "Text_Studio_Animations_Typewriter_In_pro"
+  "textAnimationPresetId": "Text_Studio_Animations_Typewriter_Loop"
 }

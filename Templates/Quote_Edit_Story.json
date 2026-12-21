@@ -21,8 +21,8 @@
     "fadeOutMs": 900,
     "beatSync": false
   },
-  "filterPresetId": "Cloud_Presets_Filters_Silver_Noir_Light_pro",
-  "effectPresetId": "Cloud_Presets_Effects_Dream_Bloom_Soft_pro",
-  "transitionPresetId": "Cloud_Presets_Transitions_Fade_Black_Quick_pro",
-  "textAnimationPresetId": "Text_Studio_Animations_Bounce_In_pro"
+  "filterPresetId": "Cloud_Presets_Filters_Silver_Noir_Rich",
+  "effectPresetId": "Cloud_Presets_Effects_Dream_Bloom_Bold",
+  "transitionPresetId": "Cloud_Presets_Transitions_Cross_Dissolve_Quick",
+  "textAnimationPresetId": "Text_Studio_Animations_Bounce_Out"
 }

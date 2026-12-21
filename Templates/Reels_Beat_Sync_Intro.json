@@ -21,8 +21,8 @@
     "fadeOutMs": 900,
     "beatSync": true
   },
-  "filterPresetId": "Cloud_Presets_Filters_Teal_Orange_Light_pro",
-  "effectPresetId": "Cloud_Presets_Effects_VHS_Glitch_Soft_pro",
-  "transitionPresetId": "Cloud_Presets_Transitions_Flash_Cut_Quick_pro",
-  "textAnimationPresetId": "Text_Studio_Animations_Bounce_In_pro"
+  "filterPresetId": "Cloud_Presets_Filters_Teal_Orange_Cinema",
+  "effectPresetId": "Cloud_Presets_Effects_VHS_Glitch_Classic",
+  "transitionPresetId": "Cloud_Presets_Transitions_Fade_White_Beat",
+  "textAnimationPresetId": "Text_Studio_Animations_Bounce_Out"
 }

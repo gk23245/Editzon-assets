@@ -21,8 +21,8 @@
     "fadeOutMs": 900,
     "beatSync": false
   },
-  "filterPresetId": "Cloud_Presets_Filters_Ocean_Depth_Light_pro",
+  "filterPresetId": "Cloud_Presets_Filters_Ocean_Depth_Cinema",
   "effectPresetId": "Cloud_Presets_Effects_Poster_Print_Soft",
-  "transitionPresetId": "Cloud_Presets_Transitions_Fade_White_Quick_pro",
-  "textAnimationPresetId": "Text_Studio_Animations_Blur_In_In_pro"
+  "transitionPresetId": "Cloud_Presets_Transitions_Fade_White_Beat",
+  "textAnimationPresetId": "Text_Studio_Animations_Blur_In_Out"
 }

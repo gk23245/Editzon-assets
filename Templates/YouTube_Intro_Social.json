@@ -22,7 +22,7 @@
     "beatSync": false
   },
   "filterPresetId": "Cloud_Presets_Filters_Vintage_90s_Light",
-  "effectPresetId": "Cloud_Presets_Effects_Chromatic_Split_Soft_pro",
-  "transitionPresetId": "Cloud_Presets_Transitions_Zoom_Through_Quick_pro",
+  "effectPresetId": "Cloud_Presets_Effects_VHS_Glitch_Classic",
+  "transitionPresetId": "Cloud_Presets_Transitions_Zoom_Through_Smooth",
   "textAnimationPresetId": "Text_Studio_Animations_Glitch_In"
 }

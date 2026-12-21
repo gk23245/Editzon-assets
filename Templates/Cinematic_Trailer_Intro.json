@@ -22,7 +22,7 @@
     "beatSync": false
   },
   "filterPresetId": "Cloud_Presets_Filters_Golden_Hour_Light",
-  "effectPresetId": "Cloud_Presets_Effects_Cinema_Vignette_Soft_pro",
+  "effectPresetId": "Cloud_Presets_Effects_Cinema_Vignette_Bold",
   "transitionPresetId": "Cloud_Presets_Transitions_Slide_Left_Quick",
-  "textAnimationPresetId": "Text_Studio_Animations_Neon_Pulse_In_pro"
+  "textAnimationPresetId": "Text_Studio_Animations_Neon_Pulse_Loop"
 }
